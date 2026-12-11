@@ -6,6 +6,7 @@ from argparse import ArgumentParser
 from hashlib import sha256
 from pathlib import Path
 from subprocess import check_call
+from sys import exit
 
 HERE = Path(__file__).absolute().parent
 IN = HERE / "gutenberg-in"
