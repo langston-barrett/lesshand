@@ -1,0 +1,2696 @@
+# 
+METHOD: TABLE
+ENCODE: Unicode
+PROMPT: LesshandStrict
+VERSION: 1.0
+DELIMITER: `
+VALIDINPUTKEY: "'+,-/0123456789;<=>ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz|~
+TERMINPUTKEY: 
+BEGINCHARACTER
+,afaik	as far as I know
+,ak	Alaska
+,al	Alabama
+,ar	Arkansas
+,az	Arizona
+,bk	Brooklyn
+,brb	be right back
+,ca	California
+,cdmx	Mexico City
+,chi	Chicago
+,co	Colorado
+,ct	Connecticut
+,de	Delaware
+,fl	Florida
+,fr	for real
+,fyi	for your information
+,ga	Georgia
+,hi	Hawaii
+,ia	Iowa
+,icymi	in case you missed it
+,id	Idaho
+,idc	I don't care
+,idk	I don't know
+,iirc	if I remember correctly
+,iiuc	if I understand correctly
+,il	Illinois
+,ily	I love you
+,ilysm	I love you so much
+,imho	in my honest opinion
+,imo	in my opinion
+,in	Indiana
+,jk	just kidding
+,ks	Kansas
+,ky	Kentucky
+,la	Louisiana
+,lax	Los Angeles
+,lgtm	looks good to me
+,lon	London
+,ma	Massachusetts
+,md	Maryland
+,me	Maine
+,mi	Michigan
+,mn	Minnesota
+,mo	Missouri
+,ms	Mississippi
+,mt	Montana
+,nc	North Carolina
+,nd	North Dakota
+,ne	Nebraska
+,nh	New Hampshire
+,nj	New Jersey
+,nm	New Mexico
+,np	no problem
+,nv	Nevada
+,ny	New York
+,nyc	New York City
+,ofc	of course
+,oh	Ohio
+,ok	Oklahoma
+,omw	on my way
+,or	Oregon
+,pa	Pennsylvania
+,pdx	Portland
+,ri	Rhode Island
+,rn	right now
+,sc	South Carolina
+,sd	South Dakota
+,sea	Seattle
+,stl	St Louis
+,tbh	to be honest
+,tn	Tennessee
+,ttyl	talk to you later
+,ttys	talk to you soon
+,tx	Texas
+,ty	thank you
+,tysm	thank you so much
+,ut	Utah
+,va	Virginia
+,vt	Vermont
+,wa	Washington
+,wi	Wisconsin
+,wrt	with respect to
+,wv	West Virginia
+,wy	Wyoming
+,yw	you're welcome
+;,afaik	As far as I know
+;,ak	Alaska
+;,al	Alabama
+;,ar	Arkansas
+;,az	Arizona
+;,bk	Brooklyn
+;,brb	Be right back
+;,ca	California
+;,cdmx	Mexico City
+;,chi	Chicago
+;,co	Colorado
+;,ct	Connecticut
+;,de	Delaware
+;,fl	Florida
+;,fr	For real
+;,fyi	For your information
+;,ga	Georgia
+;,hi	Hawaii
+;,ia	Iowa
+;,icymi	In case you missed it
+;,id	Idaho
+;,idc	I don't care
+;,idk	I don't know
+;,iirc	If I remember correctly
+;,iiuc	If I understand correctly
+;,il	Illinois
+;,ily	I love you
+;,ilysm	I love you so much
+;,imho	In my honest opinion
+;,imo	In my opinion
+;,in	Indiana
+;,jk	Just kidding
+;,ks	Kansas
+;,ky	Kentucky
+;,la	Louisiana
+;,lax	Los Angeles
+;,lgtm	Looks good to me
+;,lon	London
+;,ma	Massachusetts
+;,md	Maryland
+;,me	Maine
+;,mi	Michigan
+;,mn	Minnesota
+;,mo	Missouri
+;,ms	Mississippi
+;,mt	Montana
+;,nc	North Carolina
+;,nd	North Dakota
+;,ne	Nebraska
+;,nh	New Hampshire
+;,nj	New Jersey
+;,nm	New Mexico
+;,np	No problem
+;,nv	Nevada
+;,ny	New York
+;,nyc	New York City
+;,ofc	Of course
+;,oh	Ohio
+;,ok	Oklahoma
+;,omw	On my way
+;,or	Oregon
+;,pa	Pennsylvania
+;,pdx	Portland
+;,ri	Rhode Island
+;,rn	Right now
+;,sc	South Carolina
+;,sd	South Dakota
+;,sea	Seattle
+;,stl	St Louis
+;,tbh	To be honest
+;,tn	Tennessee
+;,ttyl	Talk to you later
+;,ttys	Talk to you soon
+;,tx	Texas
+;,ty	Thank you
+;,tysm	Thank you so much
+;,ut	Utah
+;,va	Virginia
+;,vt	Vermont
+;,wa	Washington
+;,wi	Wisconsin
+;,wrt	With respect to
+;,wv	West Virginia
+;,wy	Wyoming
+;,yw	You're welcome
+;abt	About
+;acty	Actually
+;addr	Address
+;af	After
+;ai'	Ain't
+;al	Also
+;appt	Appointment
+;appt'	Appointment's
+;appts	Appointments
+;appts'	Appointments'
+;apr	April
+;apr'	April's
+;aprs	Aprils
+;aprs'	Aprils'
+;aptm	Apartment
+;aptm'	Apartment's
+;aptms	Apartments
+;aptms'	Apartments'
+;ard	Around
+;aug	August
+;aug'	August's
+;augs	Augusts
+;augs'	Augusts'
+;b	Be
+;b,atl	Atlanta Hawks
+;b,bkn	Brooklyn Nets
+;b,bos	Boston Celtics
+;b,cha	Charlotte Hornets
+;b,chi	Chicago Bulls
+;b,cle	Cleveland Cavaliers
+;b,dal	Dallas Mavericks
+;b,den	Denver Nuggets
+;b,det	Detroit Pistons
+;b,gsw	Golden State Warriors
+;b,hou	Houston Rockets
+;b,ind	Indiana Pacers
+;b,lac	Los Angeles Clippers
+;b,lal	Los Angeles Lakers
+;b,mem	Memphis Grizzlies
+;b,mia	Miami Heat
+;b,mil	Milwaukee Bucks
+;b,min	Minnesota Timberwolves
+;b,nba	National Basketball Association
+;b,nop	New Orleans Pelicans
+;b,nyk	New York Knicks
+;b,okc	Oklahoma City Thunder
+;b,orl	Orlando Magic
+;b,phx	Phoenix Suns
+;b,por	Portland Trail Blazers
+;b,sac	Sacramento Kings
+;b,sas	San Antonio Spurs
+;b,tor	Toronto Raptors
+;b,uta	Utah Jazz
+;b,was	Washington Wizards
+;bb	Baby
+;bb'	Baby's
+;bbs	Babies
+;bbs'	Babies'
+;bc	Because
+;bf	Before
+;bil	Billion
+;bil'	Billion's
+;bils	Billions
+;bils'	Billions'
+;bn	Been
+;bt	But
+;bw	Between
+;c	Can
+;c'	Can't
+;c,ad	Andorra
+;c,ae	United Arab Emirates
+;c,af	Afghanistan
+;c,ag	Antigua and Barbuda
+;c,ai	Anguilla
+;c,al	Albania
+;c,am	Armenia
+;c,an	Netherlands Antilles
+;c,ao	Angola
+;c,aq	Antarctica
+;c,ar	Argentina
+;c,as	American Samoa
+;c,at	Austria
+;c,au	Australia
+;c,aw	Aruba
+;c,az	Azerbaijan
+;c,ba	Bosnia and Herzegovina
+;c,bb	Barbados
+;c,bd	Bangladesh
+;c,be	Belgium
+;c,bf	Burkina Faso
+;c,bg	Bulgaria
+;c,bh	Bahrain
+;c,bi	Burundi
+;c,bj	Benin
+;c,bm	Bermuda
+;c,bn	Brunei
+;c,bo	Bolivia
+;c,br	Brazil
+;c,bs	Bahamas
+;c,bt	Bhutan
+;c,bv	Bouvet Island
+;c,bw	Botswana
+;c,by	Belarus
+;c,bz	Belize
+;c,ca	Canada
+;c,cc	Coc
+;c,cd	Democratic Republic of the Congo
+;c,cf	Central African Republic
+;c,cg	Congo
+;c,ch	Switzerland
+;c,ci	Ivory Coast
+;c,ck	Cook Islands
+;c,cl	Chile
+;c,cm	Cameroon
+;c,cn	China
+;c,co	Colombia
+;c,cr	Costa Rica
+;c,cu	Cuba
+;c,cv	Cape Verde
+;c,cx	Christmas Island
+;c,cy	Cyprus
+;c,cz	Czech Republic
+;c,de	Germany
+;c,dj	Djibouti
+;c,dk	Denmark
+;c,dm	Dominica
+;c,do	Dominican Republic
+;c,dz	Algeria
+;c,ec	Ecuador
+;c,ee	Estonia
+;c,eg	Egypt
+;c,eh	Western Sahara
+;c,er	Eritrea
+;c,es	Spain
+;c,et	Ethiopia
+;c,fi	Finland
+;c,fj	Fiji
+;c,fk	Falkland Islands
+;c,fm	Micronesia
+;c,fo	Faroe Islands
+;c,fr	France
+;c,ga	Gabon
+;c,gb	United Kingdom
+;c,gd	Grenada
+;c,gf	French Guiana
+;c,gg	Guernsey
+;c,gh	Ghana
+;c,gi	Gibraltar
+;c,gl	Greenland
+;c,gm	Gambia
+;c,gn	Guinea
+;c,gp	Guadeloupe
+;c,gq	Equatorial Guinea
+;c,gr	Greece
+;c,gs	South Georgia and the South Sandwich Islands
+;c,gt	Guatemala
+;c,gu	Guam
+;c,gy	Guyana
+;c,hk	Hong Kong
+;c,hm	Heard Island and McDonald Islands
+;c,hn	Honduras
+;c,hr	Croatia
+;c,ht	Haiti
+;c,hu	Hungary
+;c,id	Indonesia
+;c,ie	Ireland
+;c,il	Israel
+;c,im	Isle of Man
+;c,in	India
+;c,io	British Indian Ocean Territory
+;c,iq	Iraq
+;c,ir	Iran
+;c,is	Iceland
+;c,it	Italy
+;c,je	Jersey
+;c,jm	Jamaica
+;c,jo	Jordan
+;c,jp	Japan
+;c,ke	Kenya
+;c,kg	Kyrgyzstan
+;c,kh	Cambodia
+;c,ki	Kiribati
+;c,km	Comoros
+;c,kn	Saint Kitts and Nevis
+;c,kp	Democratic People's Republic of Korea
+;c,kr	South Korea
+;c,kw	Kuwait
+;c,ky	Cayman Islands
+;c,kz	Kazakhstan
+;c,la	Laos
+;c,lb	Lebanon
+;c,lc	Saint Lucia
+;c,li	Liechtenstein
+;c,lk	Sri Lanka
+;c,lr	Liberia
+;c,ls	Lesotho
+;c,lt	Lithuania
+;c,lu	Luxembourg
+;c,lv	Latvia
+;c,ly	Libya
+;c,ma	Morocco
+;c,mc	Monaco
+;c,md	Moldova
+;c,me	Montenegro
+;c,mg	Madagascar
+;c,mh	Marshall Islands
+;c,mk	Macedonia
+;c,ml	Mali
+;c,mm	Myanmar
+;c,mn	Mongolia
+;c,mo	Macao
+;c,mp	Northern Mariana Islands
+;c,mq	Martinique
+;c,mr	Mauritania
+;c,ms	Montserrat
+;c,mt	Malta
+;c,mu	Mauritius
+;c,mv	Maldives
+;c,mw	Malawi
+;c,mx	Mexico
+;c,my	Malaysia
+;c,mz	Mozambique
+;c,na	Namibia
+;c,nc	New Caledonia
+;c,ne	Niger
+;c,nf	Norfolk Island
+;c,ng	Nigeria
+;c,ni	Nicaragua
+;c,nl	Netherlands
+;c,no	Norway
+;c,np	Nepal
+;c,nr	Nauru
+;c,nu	Niue
+;c,nz	New Zealand
+;c,om	Oman
+;c,pa	Panama
+;c,pe	Peru
+;c,pf	French Polynesia
+;c,pg	Papua New Guinea
+;c,ph	Philippines
+;c,pk	Pakistan
+;c,pl	Poland
+;c,pm	Saint Pierre and Miquelon
+;c,pn	Pitcairn
+;c,pr	Puerto Rico
+;c,ps	Palestinian Territory
+;c,pt	Portugal
+;c,pw	Palau
+;c,py	Paraguay
+;c,qa	Qatar
+;c,ro	Romania
+;c,rs	Serbia
+;c,ru	Russia
+;c,rw	Rwanda
+;c,sa	Saudi Arabia
+;c,sb	Solomon Islands
+;c,sc	Seychelles
+;c,sd	Sudan
+;c,se	Sweden
+;c,sg	Singapore
+;c,si	Slovenia
+;c,sj	Svalbard and Jan Mayen
+;c,sk	Slovakia
+;c,sl	Sierra Leone
+;c,sm	San Marino
+;c,sn	Senegal
+;c,so	Somalia
+;c,sr	Suriname
+;c,ss	South Sudan
+;c,st	Sao Tome and Principe
+;c,sv	El Salvador
+;c,sy	Syrian Arab Republic
+;c,sz	Swaziland
+;c,tc	Turks and Caicos Islands
+;c,td	Chad
+;c,tf	French Southern Territories
+;c,tg	Togo
+;c,th	Thailand
+;c,tj	Tajikistan
+;c,tk	Tokelau
+;c,tm	Turkmenistan
+;c,tn	Tunisia
+;c,to	Tonga
+;c,tr	Turkey
+;c,tt	Trinidad and Tobago
+;c,tv	Tuvalu
+;c,tw	Taiwan
+;c,tz	Tanzania
+;c,ua	Ukraine
+;c,ug	Uganda
+;c,um	United States Minor Outlying Islands
+;c,us	United States
+;c,uy	Uruguay
+;c,uz	Uzbekistan
+;c,va	Vatican City
+;c,vc	St Vincent and the Grenadines
+;c,ve	Venezuela
+;c,vg	British Virgin Islands
+;c,vi	US Virgin Islands
+;c,vn	Vietnam
+;c,vu	Vanuatu
+;c,wf	Wallis and Futuna
+;c,ws	Samoa
+;c,ye	Yemen
+;c,yt	Mayotte
+;c,za	South Africa
+;c,zm	Zambia
+;c,zw	Zimbabwe
+;cd	Could
+;cd'	Couldn't
+;ctx	Context
+;ctx'	Context's
+;ctxs'	Contexts'
+;cx	Complex
+;d	And
+;dec	December
+;dec'	December's
+;decs	Decembers
+;decs'	Decembers'
+;dept	Department
+;dept'	Department's
+;depts	Departments
+;depts'	Departments'
+;di'	Didn't
+;dn	Down
+;do'	Don't
+;doz	Dozen
+;doz'	Dozen's
+;dozs	Dozens
+;dozs'	Dozens'
+;e	They
+;e,ac	Actinium
+;e,ag	Silver
+;e,al	Aluminum
+;e,am	Americium
+;e,ar	Argon
+;e,as	Arsenic
+;e,at	Astatine
+;e,au	Gold
+;e,b	Boron
+;e,ba	Barium
+;e,be	Beryllium
+;e,bh	Bohrium
+;e,bi	Bismuth
+;e,bk	Berkelium
+;e,br	Bromine
+;e,c	Carbon
+;e,ca	Calcium
+;e,cd	Cadmium
+;e,ce	Cerium
+;e,cf	Californium
+;e,cl	Chlorine
+;e,cm	Curium
+;e,cn	Copernicium
+;e,co	Cobalt
+;e,cr	Chromium
+;e,cs	Cesium
+;e,cu	Copper
+;e,db	Dubnium
+;e,ds	Darmstadtium
+;e,dy	Dysprosium
+;e,er	Erbium
+;e,es	Einsteinium
+;e,eu	Europium
+;e,f	Fluorine
+;e,fe	Iron
+;e,fl	Flerovium
+;e,fm	Fermium
+;e,fr	Francium
+;e,ga	Gallium
+;e,gd	Gadolinium
+;e,ge	Germanium
+;e,h	Hydrogen
+;e,he	Helium
+;e,hf	Hafnium
+;e,hg	Mercury
+;e,ho	Holmium
+;e,hs	Hassium
+;e,i	Iodine
+;e,in	Indium
+;e,ir	Iridium
+;e,k	Potassium
+;e,kr	Krypton
+;e,la	Lanthanum
+;e,li	Lithium
+;e,lr	Lawrencium
+;e,lu	Lutetium
+;e,lv	Livermorium
+;e,mc	Moscovium
+;e,md	Mendelevium
+;e,mg	Magnesium
+;e,mn	Manganese
+;e,mo	Molybdenum
+;e,mt	Meitnerium
+;e,n	Nitrogen
+;e,na	Sodium
+;e,nb	Niobium
+;e,nd	Neodymium
+;e,ne	Neon
+;e,nh	Nihonium
+;e,ni	Nickel
+;e,no	Nobelium
+;e,np	Neptunium
+;e,o	Oxygen
+;e,og	Oganesson
+;e,os	Osmium
+;e,p	Phosphorus
+;e,pa	Protactinium
+;e,pb	Lead
+;e,pd	Palladium
+;e,pm	Promethium
+;e,po	Polonium
+;e,pr	Praseodymium
+;e,pt	Platinum
+;e,pu	Plutonium
+;e,ra	Radium
+;e,rb	Rubidium
+;e,re	Rhenium
+;e,rf	Rutherfordium
+;e,rg	Roentgenium
+;e,rh	Rhodium
+;e,rn	Radon
+;e,ru	Ruthenium
+;e,s	Sulfur
+;e,sb	Antimony
+;e,sc	Scandium
+;e,se	Selenium
+;e,sg	Seaborgium
+;e,si	Silicon
+;e,sm	Samarium
+;e,sn	Tin
+;e,sr	Strontium
+;e,ta	Tantalum
+;e,tb	Terbium
+;e,tc	Technetium
+;e,te	Tellurium
+;e,th	Thorium
+;e,ti	Titanium
+;e,tl	Thallium
+;e,tm	Thulium
+;e,ts	Tennessine
+;e,u	Uranium
+;e,v	Vanadium
+;e,w	Wolfram
+;e,xe	Xenon
+;e,y	Yttrium
+;e,yb	Ytterbium
+;e,zn	Zinc
+;e,zr	Zirconium
+;ee	Were
+;ee'	Weren't
+;eml	Email
+;eml'	Email's
+;emls	Emails
+;emls'	Emails'
+;esp	Especially
+;evthg	Everything
+;evthg'	Everything's
+;evy	Every
+;f	For
+;feb	February
+;feb'	February's
+;febs	Februarys
+;febs'	Februarys'
+;frid	Friday
+;frid'	Friday's
+;frids	Fridays
+;frids'	Fridays'
+;furth	Further
+;fwd	Forward
+;gd	Good
+;govt	Government
+;govt'	Government's
+;govts	Governments
+;govts'	Governments'
+;h	This
+;had'	Hadn't
+;has'	Hasn't
+;hr	Her
+;hs	His
+;hun	Hundred
+;hun'	Hundred's
+;huns	Hundreds
+;huns'	Hundreds'
+;hv	Have
+;hvq	Having
+;hw	How
+;hwv	However
+;i	I
+;id	I'd
+;il	I'll
+;im	I'm
+;info	Information
+;intl	International
+;intlly	Internationally
+;io	Into
+;ist	Interest
+;ist'	Interest's
+;istq	Interesting
+;ists	Interests
+;ists'	Interests'
+;iv	I've
+;j	Just
+;jan	January
+;jan'	January's
+;jans	Januarys
+;jans'	Januarys'
+;jul	July
+;jul'	July's
+;juls	Julys
+;juls'	Julys'
+;jun	June
+;jun'	June's
+;juns	Junes
+;juns'	Junes'
+;k	Okay
+;kp	Keep
+;kpq	Keeping
+;kw	Know
+;kwq	Knowing
+;kwqly	Knowingly
+;l	The
+;lil	Little
+;lilst	Littlest
+;ll	Will
+;ll'	Willn't
+;m	From
+;mar	March
+;mar'	March's
+;mars	Marchs
+;mars'	Marchs'
+;maxm	Maximum
+;maxm'	Maximum's
+;maxz	Maximize
+;maxzq	Maximizing
+;mgmt	Management
+;mgmt'	Management's
+;mh	Much
+;mil	Million
+;mil'	Million's
+;mils	Millions
+;mils'	Millions'
+;minm	Minimum
+;minm'	Minimum's
+;minz	Minimize
+;minzq	Minimizing
+;mjr	Major
+;mkt	Market
+;mkt'	Market's
+;mktq	Marketing
+;mkts	Markets
+;mkts'	Markets'
+;mnr	Minor
+;mond	Monday
+;mond'	Monday's
+;monds	Mondays
+;monds'	Mondays'
+;mtg	Meeting
+;mtg'	Meeting's
+;mtgs	Meetings
+;mtgs'	Meetings'
+;must'	Mustn't
+;mv	Move
+;mv'	Move's
+;mvq	Moving
+;mvs	Moves
+;mvs'	Moves'
+;n	No
+;n0	Zero
+;n1	One
+;n10	Ten
+;n11	Eleven
+;n12	Twelve
+;n13	Thirteen
+;n14	Fourteen
+;n15	Fifteen
+;n16	Sixteen
+;n17	Seventeen
+;n18	Eighteen
+;n19	Nineteen
+;n2	Two
+;n20	Twenty
+;n3	Three
+;n4	Four
+;n5	Five
+;n6	Six
+;n7	Seven
+;n8	Eight
+;n9	Nine
+;nd	Need
+;nd'	Needn't
+;nov	November
+;nov'	November's
+;novs	Novembers
+;novs'	Novembers'
+;nv	Never
+;o	Of
+;o0	Zeroth
+;o1	First
+;o10	Tenth
+;o11	Eleventh
+;o12	Twelfth
+;o13	Thirteenth
+;o14	Fourteenth
+;o15	Fifteenth
+;o16	Sixteenth
+;o17	Seventeenth
+;o18	Eighteenth
+;o19	Nineteenth
+;o2	Second
+;o20	Twentieth
+;o3	Third
+;o4	Fourth
+;o5	Fifth
+;o6	Sixth
+;o7	Seventh
+;o8	Eighth
+;o9	Ninth
+;oct	October
+;oct'	October's
+;octs	Octobers
+;octs'	Octobers'
+;org	Organization
+;org'	Organization's
+;orgs	Organizations
+;orgs'	Organizations'
+;oth	Other
+;oth'	Other's
+;othq	Othering
+;oths	Others
+;oths'	Others'
+;othw	Otherwise
+;ought'	Oughtn't
+;ov	Over
+;oy	Only
+;pls	Please
+;ppl	People
+;ppl'	People's
+;pres	President
+;pres'	President's
+;press'	Presidents'
+;q	Question
+;q'	Question's
+;qq	Questioning
+;qs	Questions
+;qs'	Questions'
+;r	Are
+;r'	Aren't
+;reqm	Requirement
+;reqm'	Requirement's
+;reqms	Requirements
+;reqms'	Requirements'
+;rly	Really
+;rqst	Request
+;rqst'	Request's
+;rqsts	Requests
+;rqsts'	Requests'
+;rt	Right
+;rt'	Right's
+;rtq	Righting
+;rts	Rights
+;rts'	Rights'
+;s	Is
+;s'	Isn't
+;satd	Saturday
+;satd'	Saturday's
+;satds	Saturdays
+;satds'	Saturdays'
+;sd	Should
+;sd'	Shouldn't
+;sep	September
+;sep'	September's
+;seps	Septembers
+;seps'	Septembers'
+;sev	Several
+;smth	Something
+;smth'	Something's
+;smths	Somethings
+;smths'	Somethings'
+;sund	Sunday
+;sund'	Sunday's
+;sunds	Sundays
+;sunds'	Sundays'
+;svc	Service
+;svc'	Service's
+;svcs	Services
+;svcs'	Services'
+;t	To
+;tg	Thing
+;tg'	Thing's
+;tgs	Things
+;tgs'	Things'
+;tho	Though
+;thou	Thousand
+;thous	Thousands
+;thous'	Thousands's
+;thouss'	Thousandss'
+;thro	Through
+;thur	Thursday
+;thur'	Thursday's
+;thurs	Thursdays
+;thurs'	Thursdays'
+;tks	Thanks
+;tmrw	Tomorrow
+;tn	Tonight
+;tn'	Tonight's
+;tog	Together
+;tril	Trillion
+;tril'	Trillion's
+;trils	Trillions
+;trils'	Trillions'
+;tt	That
+;tues	Tuesday
+;tues'	Tuesday's
+;tuess	Tuesdays
+;tuess'	Tuesdays'
+;u	You
+;u'	You're
+;ur	Your
+;v	Very
+;w	Was
+;w'	Wasn't
+;wd	Would
+;wd'	Wouldn't
+;weds	Wednesday
+;weds'	Wednesday's
+;wedss	Wednesdays
+;wedss'	Wednesdays'
+;wo	Without
+;wo'	Won't
+;x	Not
+;y	Yes
+;yh	Yeah
+Afghanistan	ERR[c,af]
+Alabama	ERR[,al]
+Alaska	ERR[,ak]
+Albania	ERR[c,al]
+Algeria	ERR[c,dz]
+Andorra	ERR[c,ad]
+Angola	ERR[c,ao]
+Anguilla	ERR[c,ai]
+Antarctica	ERR[c,aq]
+April	ERR[apr]
+April's	ERR[apr']
+Aprils	ERR[aprs]
+Aprils'	ERR[aprs']
+Argentina	ERR[c,ar]
+Arizona	ERR[,az]
+Arkansas	ERR[,ar]
+Armenia	ERR[c,am]
+Aruba	ERR[c,aw]
+August	ERR[aug]
+August's	ERR[aug']
+Augusts	ERR[augs]
+Augusts'	ERR[augs']
+Australia	ERR[c,au]
+Austria	ERR[c,at]
+Azerbaijan	ERR[c,az]
+Bahamas	ERR[c,bs]
+Bahrain	ERR[c,bh]
+Bangladesh	ERR[c,bd]
+Barbados	ERR[c,bb]
+Belarus	ERR[c,by]
+Belgium	ERR[c,be]
+Belize	ERR[c,bz]
+Benin	ERR[c,bj]
+Bermuda	ERR[c,bm]
+Bhutan	ERR[c,bt]
+Bolivia	ERR[c,bo]
+Botswana	ERR[c,bw]
+Brazil	ERR[c,br]
+Brooklyn	ERR[,bk]
+Brunei	ERR[c,bn]
+Bulgaria	ERR[c,bg]
+Burundi	ERR[c,bi]
+California	ERR[,ca]
+Cambodia	ERR[c,kh]
+Cameroon	ERR[c,cm]
+Canada	ERR[c,ca]
+Chad	ERR[c,td]
+Chicago	ERR[,chi]
+Chile	ERR[c,cl]
+China	ERR[c,cn]
+Coc	ERR[c,cc]
+Colombia	ERR[c,co]
+Colorado	ERR[,co]
+Comoros	ERR[c,km]
+Congo	ERR[c,cg]
+Connecticut	ERR[,ct]
+Croatia	ERR[c,hr]
+Cuba	ERR[c,cu]
+Cyprus	ERR[c,cy]
+December	ERR[dec]
+December's	ERR[dec']
+Decembers	ERR[decs]
+Decembers'	ERR[decs']
+Delaware	ERR[,de]
+Denmark	ERR[c,dk]
+Djibouti	ERR[c,dj]
+Dominica	ERR[c,dm]
+Ecuador	ERR[c,ec]
+Egypt	ERR[c,eg]
+Eritrea	ERR[c,er]
+Estonia	ERR[c,ee]
+Ethiopia	ERR[c,et]
+February	ERR[feb]
+February's	ERR[feb']
+Februarys	ERR[febs]
+Februarys'	ERR[febs']
+Fiji	ERR[c,fj]
+Finland	ERR[c,fi]
+Florida	ERR[,fl]
+France	ERR[c,fr]
+Friday	ERR[frid]
+Friday's	ERR[frid']
+Fridays	ERR[frids]
+Fridays'	ERR[frids']
+Gabon	ERR[c,ga]
+Gambia	ERR[c,gm]
+Georgia	ERR[,ga]
+Germany	ERR[c,de]
+Ghana	ERR[c,gh]
+Gibraltar	ERR[c,gi]
+Greece	ERR[c,gr]
+Greenland	ERR[c,gl]
+Grenada	ERR[c,gd]
+Guadeloupe	ERR[c,gp]
+Guam	ERR[c,gu]
+Guatemala	ERR[c,gt]
+Guernsey	ERR[c,gg]
+Guinea	ERR[c,gn]
+Guyana	ERR[c,gy]
+Haiti	ERR[c,ht]
+Hawaii	ERR[,hi]
+Honduras	ERR[c,hn]
+Hungary	ERR[c,hu]
+I'd	ERR[id]
+I'll	ERR[il]
+I'm	ERR[im]
+I've	ERR[iv]
+Iceland	ERR[c,is]
+Idaho	ERR[,id]
+Illinois	ERR[,il]
+India	ERR[c,in]
+Indiana	ERR[,in]
+Indonesia	ERR[c,id]
+Iowa	ERR[,ia]
+Iran	ERR[c,ir]
+Iraq	ERR[c,iq]
+Ireland	ERR[c,ie]
+Israel	ERR[c,il]
+Italy	ERR[c,it]
+Jamaica	ERR[c,jm]
+January	ERR[jan]
+January's	ERR[jan']
+Januarys	ERR[jans]
+Januarys'	ERR[jans']
+Japan	ERR[c,jp]
+Jersey	ERR[c,je]
+Jordan	ERR[c,jo]
+July	ERR[jul]
+July's	ERR[jul']
+Julys	ERR[juls]
+Julys'	ERR[juls']
+June	ERR[jun]
+June's	ERR[jun']
+Junes	ERR[juns]
+Junes'	ERR[juns']
+Kansas	ERR[,ks]
+Kazakhstan	ERR[c,kz]
+Kentucky	ERR[,ky]
+Kenya	ERR[c,ke]
+Kiribati	ERR[c,ki]
+Kuwait	ERR[c,kw]
+Kyrgyzstan	ERR[c,kg]
+Laos	ERR[c,la]
+Latvia	ERR[c,lv]
+Lebanon	ERR[c,lb]
+Lesotho	ERR[c,ls]
+Liberia	ERR[c,lr]
+Libya	ERR[c,ly]
+Liechtenstein	ERR[c,li]
+Lithuania	ERR[c,lt]
+London	ERR[,lon]
+Louisiana	ERR[,la]
+Luxembourg	ERR[c,lu]
+Macao	ERR[c,mo]
+Macedonia	ERR[c,mk]
+Madagascar	ERR[c,mg]
+Maine	ERR[,me]
+Malawi	ERR[c,mw]
+Malaysia	ERR[c,my]
+Maldives	ERR[c,mv]
+Mali	ERR[c,ml]
+Malta	ERR[c,mt]
+March	ERR[mar]
+March's	ERR[mar']
+Marchs	ERR[mars]
+Marchs'	ERR[mars']
+Martinique	ERR[c,mq]
+Maryland	ERR[,md]
+Massachusetts	ERR[,ma]
+Mauritania	ERR[c,mr]
+Mauritius	ERR[c,mu]
+Mayotte	ERR[c,yt]
+Mexico	ERR[c,mx]
+Michigan	ERR[,mi]
+Micronesia	ERR[c,fm]
+Minnesota	ERR[,mn]
+Mississippi	ERR[,ms]
+Missouri	ERR[,mo]
+Moldova	ERR[c,md]
+Monaco	ERR[c,mc]
+Monday	ERR[mond]
+Monday's	ERR[mond']
+Mondays	ERR[monds]
+Mondays'	ERR[monds']
+Mongolia	ERR[c,mn]
+Montana	ERR[,mt]
+Montenegro	ERR[c,me]
+Montserrat	ERR[c,ms]
+Morocco	ERR[c,ma]
+Mozambique	ERR[c,mz]
+Myanmar	ERR[c,mm]
+Namibia	ERR[c,na]
+Nauru	ERR[c,nr]
+Nebraska	ERR[,ne]
+Nepal	ERR[c,np]
+Netherlands	ERR[c,nl]
+Nevada	ERR[,nv]
+Nicaragua	ERR[c,ni]
+Niger	ERR[c,ne]
+Nigeria	ERR[c,ng]
+Niue	ERR[c,nu]
+Norway	ERR[c,no]
+November	ERR[nov]
+November's	ERR[nov']
+Novembers	ERR[novs]
+Novembers'	ERR[novs']
+October	ERR[oct]
+October's	ERR[oct']
+Octobers	ERR[octs]
+Octobers'	ERR[octs']
+Ohio	ERR[,oh]
+Oklahoma	ERR[,ok]
+Oman	ERR[c,om]
+Oregon	ERR[,or]
+Pakistan	ERR[c,pk]
+Palau	ERR[c,pw]
+Panama	ERR[c,pa]
+Paraguay	ERR[c,py]
+Pennsylvania	ERR[,pa]
+Peru	ERR[c,pe]
+Philippines	ERR[c,ph]
+Pitcairn	ERR[c,pn]
+Poland	ERR[c,pl]
+Portland	ERR[,pdx]
+Portugal	ERR[c,pt]
+Qatar	ERR[c,qa]
+Romania	ERR[c,ro]
+Russia	ERR[c,ru]
+Rwanda	ERR[c,rw]
+Samoa	ERR[c,ws]
+Saturday	ERR[satd]
+Saturday's	ERR[satd']
+Saturdays	ERR[satds]
+Saturdays'	ERR[satds']
+Seattle	ERR[,sea]
+Senegal	ERR[c,sn]
+September	ERR[sep]
+September's	ERR[sep']
+Septembers	ERR[seps]
+Septembers'	ERR[seps']
+Serbia	ERR[c,rs]
+Seychelles	ERR[c,sc]
+Singapore	ERR[c,sg]
+Slovakia	ERR[c,sk]
+Slovenia	ERR[c,si]
+Somalia	ERR[c,so]
+Spain	ERR[c,es]
+Sudan	ERR[c,sd]
+Sunday	ERR[sund]
+Sunday's	ERR[sund']
+Sundays	ERR[sunds]
+Sundays'	ERR[sunds']
+Suriname	ERR[c,sr]
+Swaziland	ERR[c,sz]
+Sweden	ERR[c,se]
+Switzerland	ERR[c,ch]
+Taiwan	ERR[c,tw]
+Tajikistan	ERR[c,tj]
+Tanzania	ERR[c,tz]
+Tennessee	ERR[,tn]
+Texas	ERR[,tx]
+Thailand	ERR[c,th]
+Thursday	ERR[thur]
+Thursday's	ERR[thur']
+Thursdays	ERR[thurs]
+Thursdays'	ERR[thurs']
+Togo	ERR[c,tg]
+Tokelau	ERR[c,tk]
+Tonga	ERR[c,to]
+Tuesday	ERR[tues]
+Tuesday's	ERR[tues']
+Tuesdays	ERR[tuess]
+Tuesdays'	ERR[tuess']
+Tunisia	ERR[c,tn]
+Turkey	ERR[c,tr]
+Turkmenistan	ERR[c,tm]
+Tuvalu	ERR[c,tv]
+Uganda	ERR[c,ug]
+Ukraine	ERR[c,ua]
+Uruguay	ERR[c,uy]
+Utah	ERR[,ut]
+Uzbekistan	ERR[c,uz]
+Vanuatu	ERR[c,vu]
+Venezuela	ERR[c,ve]
+Vermont	ERR[,vt]
+Vietnam	ERR[c,vn]
+Virginia	ERR[,va]
+Washington	ERR[,wa]
+Wednesday	ERR[weds]
+Wednesday's	ERR[weds']
+Wednesdays	ERR[wedss]
+Wednesdays'	ERR[wedss']
+Wisconsin	ERR[,wi]
+Wyoming	ERR[,wy]
+Yemen	ERR[c,ye]
+Zambia	ERR[c,zm]
+Zimbabwe	ERR[c,zw]
+about	ERR[abt]
+abt	about
+actinium	ERR[e,ac]
+actually	ERR[acty]
+acty	actually
+addr	address
+address	ERR[addr]
+af	after
+after	ERR[af]
+ai'	ain't
+ain't	ERR[ai']
+al	also
+also	ERR[al]
+aluminum	ERR[e,al]
+americium	ERR[e,am]
+and	ERR[d]
+antimony	ERR[e,sb]
+apartment	ERR[aptm]
+apartment's	ERR[aptm']
+apartments	ERR[aptms]
+apartments'	ERR[aptms']
+appointment	ERR[appt]
+appointment's	ERR[appt']
+appointments	ERR[appts]
+appointments'	ERR[appts']
+appt	appointment
+appt'	appointment's
+appts	appointments
+appts'	appointments'
+apr	April
+apr'	April's
+aprs	Aprils
+aprs'	Aprils'
+aptm	apartment
+aptm'	apartment's
+aptms	apartments
+aptms'	apartments'
+ard	around
+are	ERR[r]
+aren't	ERR[r']
+argon	ERR[e,ar]
+around	ERR[ard]
+arsenic	ERR[e,as]
+astatine	ERR[e,at]
+aug	August
+aug'	August's
+augs	Augusts
+augs'	Augusts'
+b	be
+b,atl	Atlanta Hawks
+b,bkn	Brooklyn Nets
+b,bos	Boston Celtics
+b,cha	Charlotte Hornets
+b,chi	Chicago Bulls
+b,cle	Cleveland Cavaliers
+b,dal	Dallas Mavericks
+b,den	Denver Nuggets
+b,det	Detroit Pistons
+b,gsw	Golden State Warriors
+b,hou	Houston Rockets
+b,ind	Indiana Pacers
+b,lac	Los Angeles Clippers
+b,lal	Los Angeles Lakers
+b,mem	Memphis Grizzlies
+b,mia	Miami Heat
+b,mil	Milwaukee Bucks
+b,min	Minnesota Timberwolves
+b,nba	National Basketball Association
+b,nop	New Orleans Pelicans
+b,nyk	New York Knicks
+b,okc	Oklahoma City Thunder
+b,orl	Orlando Magic
+b,phx	Phoenix Suns
+b,por	Portland Trail Blazers
+b,sac	Sacramento Kings
+b,sas	San Antonio Spurs
+b,tor	Toronto Raptors
+b,uta	Utah Jazz
+b,was	Washington Wizards
+babies	ERR[bbs]
+babies'	ERR[bbs']
+baby	ERR[bb]
+baby's	ERR[bb']
+barium	ERR[e,ba]
+bb	baby
+bb'	baby's
+bbs	babies
+bbs'	babies'
+bc	because
+be	ERR[b]
+because	ERR[bc]
+been	ERR[bn]
+before	ERR[bf]
+berkelium	ERR[e,bk]
+beryllium	ERR[e,be]
+between	ERR[bw]
+bf	before
+bil	billion
+bil'	billion's
+billion	ERR[bil]
+billion's	ERR[bil']
+billions	ERR[bils]
+billions'	ERR[bils']
+bils	billions
+bils'	billions'
+bismuth	ERR[e,bi]
+bn	been
+bohrium	ERR[e,bh]
+boron	ERR[e,b]
+bromine	ERR[e,br]
+bt	but
+but	ERR[bt]
+bw	between
+c	can
+c'	can't
+c,ad	Andorra
+c,ae	United Arab Emirates
+c,af	Afghanistan
+c,ag	Antigua and Barbuda
+c,ai	Anguilla
+c,al	Albania
+c,am	Armenia
+c,an	Netherlands Antilles
+c,ao	Angola
+c,aq	Antarctica
+c,ar	Argentina
+c,as	American Samoa
+c,at	Austria
+c,au	Australia
+c,aw	Aruba
+c,az	Azerbaijan
+c,ba	Bosnia and Herzegovina
+c,bb	Barbados
+c,bd	Bangladesh
+c,be	Belgium
+c,bf	Burkina Faso
+c,bg	Bulgaria
+c,bh	Bahrain
+c,bi	Burundi
+c,bj	Benin
+c,bm	Bermuda
+c,bn	Brunei
+c,bo	Bolivia
+c,br	Brazil
+c,bs	Bahamas
+c,bt	Bhutan
+c,bv	Bouvet Island
+c,bw	Botswana
+c,by	Belarus
+c,bz	Belize
+c,ca	Canada
+c,cc	Coc
+c,cd	Democratic Republic of the Congo
+c,cf	Central African Republic
+c,cg	Congo
+c,ch	Switzerland
+c,ci	Ivory Coast
+c,ck	Cook Islands
+c,cl	Chile
+c,cm	Cameroon
+c,cn	China
+c,co	Colombia
+c,cr	Costa Rica
+c,cu	Cuba
+c,cv	Cape Verde
+c,cx	Christmas Island
+c,cy	Cyprus
+c,cz	Czech Republic
+c,de	Germany
+c,dj	Djibouti
+c,dk	Denmark
+c,dm	Dominica
+c,do	Dominican Republic
+c,dz	Algeria
+c,ec	Ecuador
+c,ee	Estonia
+c,eg	Egypt
+c,eh	Western Sahara
+c,er	Eritrea
+c,es	Spain
+c,et	Ethiopia
+c,fi	Finland
+c,fj	Fiji
+c,fk	Falkland Islands
+c,fm	Micronesia
+c,fo	Faroe Islands
+c,fr	France
+c,ga	Gabon
+c,gb	United Kingdom
+c,gd	Grenada
+c,gf	French Guiana
+c,gg	Guernsey
+c,gh	Ghana
+c,gi	Gibraltar
+c,gl	Greenland
+c,gm	Gambia
+c,gn	Guinea
+c,gp	Guadeloupe
+c,gq	Equatorial Guinea
+c,gr	Greece
+c,gs	South Georgia and the South Sandwich Islands
+c,gt	Guatemala
+c,gu	Guam
+c,gy	Guyana
+c,hk	Hong Kong
+c,hm	Heard Island and McDonald Islands
+c,hn	Honduras
+c,hr	Croatia
+c,ht	Haiti
+c,hu	Hungary
+c,id	Indonesia
+c,ie	Ireland
+c,il	Israel
+c,im	Isle of Man
+c,in	India
+c,io	British Indian Ocean Territory
+c,iq	Iraq
+c,ir	Iran
+c,is	Iceland
+c,it	Italy
+c,je	Jersey
+c,jm	Jamaica
+c,jo	Jordan
+c,jp	Japan
+c,ke	Kenya
+c,kg	Kyrgyzstan
+c,kh	Cambodia
+c,ki	Kiribati
+c,km	Comoros
+c,kn	Saint Kitts and Nevis
+c,kp	Democratic People's Republic of Korea
+c,kr	South Korea
+c,kw	Kuwait
+c,ky	Cayman Islands
+c,kz	Kazakhstan
+c,la	Laos
+c,lb	Lebanon
+c,lc	Saint Lucia
+c,li	Liechtenstein
+c,lk	Sri Lanka
+c,lr	Liberia
+c,ls	Lesotho
+c,lt	Lithuania
+c,lu	Luxembourg
+c,lv	Latvia
+c,ly	Libya
+c,ma	Morocco
+c,mc	Monaco
+c,md	Moldova
+c,me	Montenegro
+c,mg	Madagascar
+c,mh	Marshall Islands
+c,mk	Macedonia
+c,ml	Mali
+c,mm	Myanmar
+c,mn	Mongolia
+c,mo	Macao
+c,mp	Northern Mariana Islands
+c,mq	Martinique
+c,mr	Mauritania
+c,ms	Montserrat
+c,mt	Malta
+c,mu	Mauritius
+c,mv	Maldives
+c,mw	Malawi
+c,mx	Mexico
+c,my	Malaysia
+c,mz	Mozambique
+c,na	Namibia
+c,nc	New Caledonia
+c,ne	Niger
+c,nf	Norfolk Island
+c,ng	Nigeria
+c,ni	Nicaragua
+c,nl	Netherlands
+c,no	Norway
+c,np	Nepal
+c,nr	Nauru
+c,nu	Niue
+c,nz	New Zealand
+c,om	Oman
+c,pa	Panama
+c,pe	Peru
+c,pf	French Polynesia
+c,pg	Papua New Guinea
+c,ph	Philippines
+c,pk	Pakistan
+c,pl	Poland
+c,pm	Saint Pierre and Miquelon
+c,pn	Pitcairn
+c,pr	Puerto Rico
+c,ps	Palestinian Territory
+c,pt	Portugal
+c,pw	Palau
+c,py	Paraguay
+c,qa	Qatar
+c,ro	Romania
+c,rs	Serbia
+c,ru	Russia
+c,rw	Rwanda
+c,sa	Saudi Arabia
+c,sb	Solomon Islands
+c,sc	Seychelles
+c,sd	Sudan
+c,se	Sweden
+c,sg	Singapore
+c,si	Slovenia
+c,sj	Svalbard and Jan Mayen
+c,sk	Slovakia
+c,sl	Sierra Leone
+c,sm	San Marino
+c,sn	Senegal
+c,so	Somalia
+c,sr	Suriname
+c,ss	South Sudan
+c,st	Sao Tome and Principe
+c,sv	El Salvador
+c,sy	Syrian Arab Republic
+c,sz	Swaziland
+c,tc	Turks and Caicos Islands
+c,td	Chad
+c,tf	French Southern Territories
+c,tg	Togo
+c,th	Thailand
+c,tj	Tajikistan
+c,tk	Tokelau
+c,tm	Turkmenistan
+c,tn	Tunisia
+c,to	Tonga
+c,tr	Turkey
+c,tt	Trinidad and Tobago
+c,tv	Tuvalu
+c,tw	Taiwan
+c,tz	Tanzania
+c,ua	Ukraine
+c,ug	Uganda
+c,um	United States Minor Outlying Islands
+c,us	United States
+c,uy	Uruguay
+c,uz	Uzbekistan
+c,va	Vatican City
+c,vc	St Vincent and the Grenadines
+c,ve	Venezuela
+c,vg	British Virgin Islands
+c,vi	US Virgin Islands
+c,vn	Vietnam
+c,vu	Vanuatu
+c,wf	Wallis and Futuna
+c,ws	Samoa
+c,ye	Yemen
+c,yt	Mayotte
+c,za	South Africa
+c,zm	Zambia
+c,zw	Zimbabwe
+cadmium	ERR[e,cd]
+calcium	ERR[e,ca]
+californium	ERR[e,cf]
+can	ERR[c]
+can't	ERR[c']
+carbon	ERR[e,c]
+cd	could
+cd'	couldn't
+cerium	ERR[e,ce]
+cesium	ERR[e,cs]
+chlorine	ERR[e,cl]
+chromium	ERR[e,cr]
+cobalt	ERR[e,co]
+complex	ERR[cx]
+context	ERR[ctx]
+context's	ERR[ctx']
+contexts'	ERR[ctxs']
+copernicium	ERR[e,cn]
+copper	ERR[e,cu]
+could	ERR[cd]
+couldn't	ERR[cd']
+ctx	context
+ctx'	context's
+ctxs'	contexts'
+curium	ERR[e,cm]
+cx	complex
+d	and
+darmstadtium	ERR[e,ds]
+dec	December
+dec'	December's
+decs	Decembers
+decs'	Decembers'
+department	ERR[dept]
+department's	ERR[dept']
+departments	ERR[depts]
+departments'	ERR[depts']
+dept	department
+dept'	department's
+depts	departments
+depts'	departments'
+di'	didn't
+didn't	ERR[di']
+dn	down
+do'	don't
+don't	ERR[do']
+down	ERR[dn]
+doz	dozen
+doz'	dozen's
+dozen	ERR[doz]
+dozen's	ERR[doz']
+dozens	ERR[dozs]
+dozens'	ERR[dozs']
+dozs	dozens
+dozs'	dozens'
+dubnium	ERR[e,db]
+dysprosium	ERR[e,dy]
+e	they
+e,ac	actinium
+e,ag	silver
+e,al	aluminum
+e,am	americium
+e,ar	argon
+e,as	arsenic
+e,at	astatine
+e,au	gold
+e,b	boron
+e,ba	barium
+e,be	beryllium
+e,bh	bohrium
+e,bi	bismuth
+e,bk	berkelium
+e,br	bromine
+e,c	carbon
+e,ca	calcium
+e,cd	cadmium
+e,ce	cerium
+e,cf	californium
+e,cl	chlorine
+e,cm	curium
+e,cn	copernicium
+e,co	cobalt
+e,cr	chromium
+e,cs	cesium
+e,cu	copper
+e,db	dubnium
+e,ds	darmstadtium
+e,dy	dysprosium
+e,er	erbium
+e,es	einsteinium
+e,eu	europium
+e,f	fluorine
+e,fe	iron
+e,fl	flerovium
+e,fm	fermium
+e,fr	francium
+e,ga	gallium
+e,gd	gadolinium
+e,ge	germanium
+e,h	hydrogen
+e,he	helium
+e,hf	hafnium
+e,hg	mercury
+e,ho	holmium
+e,hs	hassium
+e,i	iodine
+e,in	indium
+e,ir	iridium
+e,k	potassium
+e,kr	krypton
+e,la	lanthanum
+e,li	lithium
+e,lr	lawrencium
+e,lu	lutetium
+e,lv	livermorium
+e,mc	moscovium
+e,md	mendelevium
+e,mg	magnesium
+e,mn	manganese
+e,mo	molybdenum
+e,mt	meitnerium
+e,n	nitrogen
+e,na	sodium
+e,nb	niobium
+e,nd	neodymium
+e,ne	neon
+e,nh	nihonium
+e,ni	nickel
+e,no	nobelium
+e,np	neptunium
+e,o	oxygen
+e,og	oganesson
+e,os	osmium
+e,p	phosphorus
+e,pa	protactinium
+e,pb	lead
+e,pd	palladium
+e,pm	promethium
+e,po	polonium
+e,pr	praseodymium
+e,pt	platinum
+e,pu	plutonium
+e,ra	radium
+e,rb	rubidium
+e,re	rhenium
+e,rf	rutherfordium
+e,rg	roentgenium
+e,rh	rhodium
+e,rn	radon
+e,ru	ruthenium
+e,s	sulfur
+e,sb	antimony
+e,sc	scandium
+e,se	selenium
+e,sg	seaborgium
+e,si	silicon
+e,sm	samarium
+e,sn	tin
+e,sr	strontium
+e,ta	tantalum
+e,tb	terbium
+e,tc	technetium
+e,te	tellurium
+e,th	thorium
+e,ti	titanium
+e,tl	thallium
+e,tm	thulium
+e,ts	tennessine
+e,u	uranium
+e,v	vanadium
+e,w	wolfram
+e,xe	xenon
+e,y	yttrium
+e,yb	ytterbium
+e,zn	zinc
+e,zr	zirconium
+ee	were
+ee'	weren't
+eight	ERR[n8]
+eighteen	ERR[n18]
+eighteenth	ERR[o18]
+eighth	ERR[o8]
+einsteinium	ERR[e,es]
+eleven	ERR[n11]
+eleventh	ERR[o11]
+email	ERR[eml]
+email's	ERR[eml']
+emails	ERR[emls]
+emails'	ERR[emls']
+eml	email
+eml'	email's
+emls	emails
+emls'	emails'
+erbium	ERR[e,er]
+esp	especially
+especially	ERR[esp]
+europium	ERR[e,eu]
+every	ERR[evy]
+everything	ERR[evthg]
+everything's	ERR[evthg']
+evthg	everything
+evthg'	everything's
+evy	every
+f	for
+feb	February
+feb'	February's
+febs	Februarys
+febs'	Februarys'
+fermium	ERR[e,fm]
+fifteen	ERR[n15]
+fifteenth	ERR[o15]
+fifth	ERR[o5]
+first	ERR[o1]
+five	ERR[n5]
+flerovium	ERR[e,fl]
+fluorine	ERR[e,f]
+for	ERR[f]
+forward	ERR[fwd]
+four	ERR[n4]
+fourteen	ERR[n14]
+fourteenth	ERR[o14]
+fourth	ERR[o4]
+francium	ERR[e,fr]
+frid	Friday
+frid'	Friday's
+frids	Fridays
+frids'	Fridays'
+from	ERR[m]
+furth	further
+further	ERR[furth]
+fwd	forward
+gadolinium	ERR[e,gd]
+gallium	ERR[e,ga]
+gd	good
+germanium	ERR[e,ge]
+gold	ERR[e,au]
+good	ERR[gd]
+government	ERR[govt]
+government's	ERR[govt']
+governments	ERR[govts]
+governments'	ERR[govts']
+govt	government
+govt'	government's
+govts	governments
+govts'	governments'
+h	this
+had'	hadn't
+hadn't	ERR[had']
+hafnium	ERR[e,hf]
+has'	hasn't
+hasn't	ERR[has']
+hassium	ERR[e,hs]
+have	ERR[hv]
+having	ERR[hvq]
+helium	ERR[e,he]
+her	ERR[hr]
+his	ERR[hs]
+holmium	ERR[e,ho]
+how	ERR[hw]
+however	ERR[hwv]
+hr	her
+hs	his
+hun	hundred
+hun'	hundred's
+hundred	ERR[hun]
+hundred's	ERR[hun']
+hundreds	ERR[huns]
+hundreds'	ERR[huns']
+huns	hundreds
+huns'	hundreds'
+hv	have
+hvq	having
+hw	how
+hwv	however
+hydrogen	ERR[e,h]
+i	I
+id	I'd
+il	I'll
+im	I'm
+indium	ERR[e,in]
+info	information
+information	ERR[info]
+interest	ERR[ist]
+interest's	ERR[ist']
+interesting	ERR[istq]
+interests	ERR[ists]
+interests'	ERR[ists']
+international	ERR[intl]
+internationally	ERR[intlly]
+intl	international
+intlly	internationally
+into	ERR[io]
+io	into
+iodine	ERR[e,i]
+iridium	ERR[e,ir]
+iron	ERR[e,fe]
+is	ERR[s]
+isn't	ERR[s']
+ist	interest
+ist'	interest's
+istq	interesting
+ists	interests
+ists'	interests'
+iv	I've
+j	just
+jan	January
+jan'	January's
+jans	Januarys
+jans'	Januarys'
+jul	July
+jul'	July's
+juls	Julys
+juls'	Julys'
+jun	June
+jun'	June's
+juns	Junes
+juns'	Junes'
+just	ERR[j]
+k	okay
+keep	ERR[kp]
+keeping	ERR[kpq]
+know	ERR[kw]
+knowing	ERR[kwq]
+knowingly	ERR[kwqly]
+kp	keep
+kpq	keeping
+krypton	ERR[e,kr]
+kw	know
+kwq	knowing
+kwqly	knowingly
+l	the
+lanthanum	ERR[e,la]
+lawrencium	ERR[e,lr]
+lead	ERR[e,pb]
+lil	little
+lilst	littlest
+lithium	ERR[e,li]
+little	ERR[lil]
+littlest	ERR[lilst]
+livermorium	ERR[e,lv]
+ll	will
+ll'	willn't
+lutetium	ERR[e,lu]
+m	from
+magnesium	ERR[e,mg]
+major	ERR[mjr]
+management	ERR[mgmt]
+management's	ERR[mgmt']
+manganese	ERR[e,mn]
+mar	March
+mar'	March's
+market	ERR[mkt]
+market's	ERR[mkt']
+marketing	ERR[mktq]
+markets	ERR[mkts]
+markets'	ERR[mkts']
+mars	Marchs
+mars'	Marchs'
+maximize	ERR[maxz]
+maximizing	ERR[maxzq]
+maximum	ERR[maxm]
+maximum's	ERR[maxm']
+maxm	maximum
+maxm'	maximum's
+maxz	maximize
+maxzq	maximizing
+meeting	ERR[mtg]
+meeting's	ERR[mtg']
+meetings	ERR[mtgs]
+meetings'	ERR[mtgs']
+meitnerium	ERR[e,mt]
+mendelevium	ERR[e,md]
+mercury	ERR[e,hg]
+mgmt	management
+mgmt'	management's
+mh	much
+mil	million
+mil'	million's
+million	ERR[mil]
+million's	ERR[mil']
+millions	ERR[mils]
+millions'	ERR[mils']
+mils	millions
+mils'	millions'
+minimize	ERR[minz]
+minimizing	ERR[minzq]
+minimum	ERR[minm]
+minimum's	ERR[minm']
+minm	minimum
+minm'	minimum's
+minor	ERR[mnr]
+minz	minimize
+minzq	minimizing
+mjr	major
+mkt	market
+mkt'	market's
+mktq	marketing
+mkts	markets
+mkts'	markets'
+mnr	minor
+molybdenum	ERR[e,mo]
+mond	Monday
+mond'	Monday's
+monds	Mondays
+monds'	Mondays'
+moscovium	ERR[e,mc]
+move	ERR[mv]
+move's	ERR[mv']
+moves	ERR[mvs]
+moves'	ERR[mvs']
+moving	ERR[mvq]
+mtg	meeting
+mtg'	meeting's
+mtgs	meetings
+mtgs'	meetings'
+much	ERR[mh]
+must'	mustn't
+mustn't	ERR[must']
+mv	move
+mv'	move's
+mvq	moving
+mvs	moves
+mvs'	moves'
+n	no
+n0	zero
+n1	one
+n10	ten
+n11	eleven
+n12	twelve
+n13	thirteen
+n14	fourteen
+n15	fifteen
+n16	sixteen
+n17	seventeen
+n18	eighteen
+n19	nineteen
+n2	two
+n20	twenty
+n3	three
+n4	four
+n5	five
+n6	six
+n7	seven
+n8	eight
+n9	nine
+nd	need
+nd'	needn't
+need	ERR[nd]
+needn't	ERR[nd']
+neodymium	ERR[e,nd]
+neon	ERR[e,ne]
+neptunium	ERR[e,np]
+never	ERR[nv]
+nickel	ERR[e,ni]
+nihonium	ERR[e,nh]
+nine	ERR[n9]
+nineteen	ERR[n19]
+nineteenth	ERR[o19]
+ninth	ERR[o9]
+niobium	ERR[e,nb]
+nitrogen	ERR[e,n]
+no	ERR[n]
+nobelium	ERR[e,no]
+not	ERR[x]
+nov	November
+nov'	November's
+novs	Novembers
+novs'	Novembers'
+nv	never
+o	of
+o0	zeroth
+o1	first
+o10	tenth
+o11	eleventh
+o12	twelfth
+o13	thirteenth
+o14	fourteenth
+o15	fifteenth
+o16	sixteenth
+o17	seventeenth
+o18	eighteenth
+o19	nineteenth
+o2	second
+o20	twentieth
+o3	third
+o4	fourth
+o5	fifth
+o6	sixth
+o7	seventh
+o8	eighth
+o9	ninth
+oct	October
+oct'	October's
+octs	Octobers
+octs'	Octobers'
+of	ERR[o]
+oganesson	ERR[e,og]
+okay	ERR[k]
+one	ERR[n1]
+only	ERR[oy]
+org	organization
+org'	organization's
+organization	ERR[org]
+organization's	ERR[org']
+organizations	ERR[orgs]
+organizations'	ERR[orgs']
+orgs	organizations
+orgs'	organizations'
+osmium	ERR[e,os]
+oth	other
+oth'	other's
+other	ERR[oth]
+other's	ERR[oth']
+othering	ERR[othq]
+others	ERR[oths]
+others'	ERR[oths']
+otherwise	ERR[othw]
+othq	othering
+oths	others
+oths'	others'
+othw	otherwise
+ought'	oughtn't
+oughtn't	ERR[ought']
+ov	over
+over	ERR[ov]
+oxygen	ERR[e,o]
+oy	only
+palladium	ERR[e,pd]
+people	ERR[ppl]
+people's	ERR[ppl']
+phosphorus	ERR[e,p]
+platinum	ERR[e,pt]
+please	ERR[pls]
+pls	please
+plutonium	ERR[e,pu]
+polonium	ERR[e,po]
+potassium	ERR[e,k]
+ppl	people
+ppl'	people's
+praseodymium	ERR[e,pr]
+pres	president
+pres'	president's
+president	ERR[pres]
+president's	ERR[pres']
+presidents'	ERR[press']
+press'	presidents'
+promethium	ERR[e,pm]
+protactinium	ERR[e,pa]
+q	question
+q'	question's
+qq	questioning
+qs	questions
+qs'	questions'
+question	ERR[q]
+question's	ERR[q']
+questioning	ERR[qq]
+questions	ERR[qs]
+questions'	ERR[qs']
+r	are
+r'	aren't
+radium	ERR[e,ra]
+radon	ERR[e,rn]
+really	ERR[rly]
+reqm	requirement
+reqm'	requirement's
+reqms	requirements
+reqms'	requirements'
+request	ERR[rqst]
+request's	ERR[rqst']
+requests	ERR[rqsts]
+requests'	ERR[rqsts']
+requirement	ERR[reqm]
+requirement's	ERR[reqm']
+requirements	ERR[reqms]
+requirements'	ERR[reqms']
+rhenium	ERR[e,re]
+rhodium	ERR[e,rh]
+right	ERR[rt]
+right's	ERR[rt']
+righting	ERR[rtq]
+rights	ERR[rts]
+rights'	ERR[rts']
+rly	really
+roentgenium	ERR[e,rg]
+rqst	request
+rqst'	request's
+rqsts	requests
+rqsts'	requests'
+rt	right
+rt'	right's
+rtq	righting
+rts	rights
+rts'	rights'
+rubidium	ERR[e,rb]
+ruthenium	ERR[e,ru]
+rutherfordium	ERR[e,rf]
+s	is
+s'	isn't
+samarium	ERR[e,sm]
+satd	Saturday
+satd'	Saturday's
+satds	Saturdays
+satds'	Saturdays'
+scandium	ERR[e,sc]
+sd	should
+sd'	shouldn't
+seaborgium	ERR[e,sg]
+second	ERR[o2]
+selenium	ERR[e,se]
+sep	September
+sep'	September's
+seps	Septembers
+seps'	Septembers'
+service	ERR[svc]
+service's	ERR[svc']
+services	ERR[svcs]
+services'	ERR[svcs']
+sev	several
+seven	ERR[n7]
+seventeen	ERR[n17]
+seventeenth	ERR[o17]
+seventh	ERR[o7]
+several	ERR[sev]
+should	ERR[sd]
+shouldn't	ERR[sd']
+silicon	ERR[e,si]
+silver	ERR[e,ag]
+six	ERR[n6]
+sixteen	ERR[n16]
+sixteenth	ERR[o16]
+sixth	ERR[o6]
+smth	something
+smth'	something's
+smths	somethings
+smths'	somethings'
+sodium	ERR[e,na]
+something	ERR[smth]
+something's	ERR[smth']
+somethings	ERR[smths]
+somethings'	ERR[smths']
+strontium	ERR[e,sr]
+sulfur	ERR[e,s]
+sund	Sunday
+sund'	Sunday's
+sunds	Sundays
+sunds'	Sundays'
+svc	service
+svc'	service's
+svcs	services
+svcs'	services'
+t	to
+tantalum	ERR[e,ta]
+technetium	ERR[e,tc]
+tellurium	ERR[e,te]
+ten	ERR[n10]
+tennessine	ERR[e,ts]
+tenth	ERR[o10]
+terbium	ERR[e,tb]
+tg	thing
+tg'	thing's
+tgs	things
+tgs'	things'
+thallium	ERR[e,tl]
+thanks	ERR[tks]
+that	ERR[tt]
+the	ERR[l]
+they	ERR[e]
+thing	ERR[tg]
+thing's	ERR[tg']
+things	ERR[tgs]
+things'	ERR[tgs']
+third	ERR[o3]
+thirteen	ERR[n13]
+thirteenth	ERR[o13]
+this	ERR[h]
+tho	though
+thorium	ERR[e,th]
+thou	thousand
+though	ERR[tho]
+thous	thousands
+thous'	thousands's
+thousand	ERR[thou]
+thousands	ERR[thous]
+thousands's	ERR[thous']
+thousandss'	ERR[thouss']
+thouss'	thousandss'
+three	ERR[n3]
+thro	through
+through	ERR[thro]
+thulium	ERR[e,tm]
+thur	Thursday
+thur'	Thursday's
+thurs	Thursdays
+thurs'	Thursdays'
+tin	ERR[e,sn]
+titanium	ERR[e,ti]
+tks	thanks
+tmrw	tomorrow
+tn	tonight
+tn'	tonight's
+to	ERR[t]
+tog	together
+together	ERR[tog]
+tomorrow	ERR[tmrw]
+tonight	ERR[tn]
+tonight's	ERR[tn']
+tril	trillion
+tril'	trillion's
+trillion	ERR[tril]
+trillion's	ERR[tril']
+trillions	ERR[trils]
+trillions'	ERR[trils']
+trils	trillions
+trils'	trillions'
+tt	that
+tues	Tuesday
+tues'	Tuesday's
+tuess	Tuesdays
+tuess'	Tuesdays'
+twelfth	ERR[o12]
+twelve	ERR[n12]
+twentieth	ERR[o20]
+twenty	ERR[n20]
+two	ERR[n2]
+u	you
+u'	you're
+ur	your
+uranium	ERR[e,u]
+v	very
+vanadium	ERR[e,v]
+very	ERR[v]
+w	was
+w'	wasn't
+was	ERR[w]
+wasn't	ERR[w']
+wd	would
+wd'	wouldn't
+weds	Wednesday
+weds'	Wednesday's
+wedss	Wednesdays
+wedss'	Wednesdays'
+were	ERR[ee]
+weren't	ERR[ee']
+will	ERR[ll]
+willn't	ERR[ll']
+without	ERR[wo]
+wo	without
+wo'	won't
+wolfram	ERR[e,w]
+won't	ERR[wo']
+would	ERR[wd]
+wouldn't	ERR[wd']
+x	not
+x,"o	ö
+x,'	′
+x,''	″
+x,'''	‴
+x,->	→
+x,-o	⊸
+x,-|	⊣
+x,1/2	½
+x,1/3	⅓
+x,1/4	¼
+x,1/5	⅕
+x,1/6	⅙
+x,1/8	⅛
+x,2/3	⅔
+x,2/5	⅖
+x,3/4	¾
+x,3/5	⅗
+x,3/8	⅜
+x,4/5	⅘
+x,5/6	⅚
+x,5/8	⅝
+x,7/8	⅞
+x,<-	←
+x,<->	↔
+x,<<	⟨
+x,<=	⇐
+x,<=>	⇔
+x,<|	◅
+x,==	≡
+x,=>	⇒
+x,>>	⟩
+x,CC	ℂ
+x,NN	ℕ
+x,QQ	ℚ
+x,RR	ℝ
+x,Rightarrow	⇒
+x,ZZ	ℤ
+x,[[	⟦
+x,]]	⟧
+x,^+	⁺
+x,^-	⁻
+x,^0	⁰
+x,^1	¹
+x,^2	²
+x,^3	³
+x,^4	⁴
+x,^5	⁵
+x,^6	⁶
+x,^7	⁷
+x,^8	⁸
+x,^9	⁹
+x,^a	ᵃ`ᴬ
+x,^alpha	ᵅ
+x,^b	ᵇ`ᴮ
+x,^beta	ᵝ
+x,^c	ᶜ
+x,^chi	ᵡ
+x,^d	ᵈ`ᴰ
+x,^delta	ᵟ
+x,^e	ᵉ`ᴱ
+x,^epsilon	ᵋ
+x,^g	ᵍ`ᴳ
+x,^gamma	ᵞ
+x,^h	ʰ`ᴴ
+x,^i	ⁱ`ᴵ
+x,^iota	ᶥ
+x,^j	ʲ`ᴶ
+x,^k	ᵏ`ᴷ
+x,^l	ˡ`ᴸ
+x,^m	ᵐ`ᴹ
+x,^n	ⁿ`ᴺ
+x,^o	º`ᴼ
+x,^p	ᵖ`ᴾ
+x,^phi	ᶲ
+x,^psi	ᵠ
+x,^r	ʳ`ᴿ
+x,^s	ˢ
+x,^t	ᵗ`ᵀ
+x,^theta	ᶿ
+x,^tm	™
+x,^u	ᵘ`ᵁ
+x,^v	ᵛ`ⱽ
+x,^w	ʷ`ᵂ
+x,^x	ˣ
+x,^y	ʸ
+x,^z	ᶻ
+x,_+	₊
+x,_-	₋
+x,_0	₀
+x,_1	₁
+x,_2	₂
+x,_3	₃
+x,_4	₄
+x,_5	₅
+x,_6	₆
+x,_7	₇
+x,_8	₈
+x,_9	₉
+x,_a	ₐ
+x,_beta	ᵦ
+x,_chi	ᵪ
+x,_e	ₑ
+x,_gamma	ᵧ
+x,_i	ᵢ
+x,_j	ⱼ
+x,_o	ₒ
+x,_psi	ᵩ
+x,_r	ᵣ
+x,_rho	ᵨ
+x,_u	ᵤ
+x,_v	ᵥ
+x,_x	ₓ
+x,_|	⌋
+x,adjoint	⊣
+x,aleph	ℵ
+x,alpha	α
+x,and	∧
+x,angle	∠
+x,approx	≈
+x,ast	∗
+x,bbA	𝔸
+x,bbB	𝔹
+x,bbC	ℂ
+x,bbD	𝔻
+x,bbE	𝔼
+x,bbF	𝔽
+x,bbG	𝔾
+x,bbH	ℍ
+x,bbI	𝕀
+x,bbJ	𝕁
+x,bbK	𝕂
+x,bbL	𝕃
+x,bbM	𝕄
+x,bbN	ℕ
+x,bbO	𝕆
+x,bbP	ℙ
+x,bbQ	ℚ
+x,bbR	ℝ
+x,bbS	𝕊
+x,bbT	𝕋
+x,bbU	𝕌
+x,bbV	𝕍
+x,bbW	𝕎
+x,bbX	𝕏
+x,bbY	𝕐
+x,bbZ	ℤ
+x,because	∵
+x,beta	β
+x,blacksquare	▪
+x,bot	⊥
+x,bowtie	⋈
+x,box	□
+x,boxplus	⊞
+x,boxtimes	⊠
+x,bullet	∙`•
+x,c->	↪
+x,cap	∩
+x,cbrt	∛
+x,cdot	·
+x,cdots	⋯
+x,chi	χ
+x,circ	∘
+x,circle	◯
+x,cong	≅
+x,cup	∪
+x,dag	†
+x,ddag	‡
+x,ddelta	Δ
+x,ddownarrow	⇓
+x,deg	°
+x,delta	δ
+x,dh	ð
+x,diamond	◇
+x,div	÷
+x,divides	∣
+x,dleft	⇐
+x,down	↓
+x,downarrow	↓
+x,drdots	⋱
+x,dright	⇒
+x,dstile	⊨
+x,ell	ℓ
+x,emptyset	∅
+x,entails	⊢
+x,epsilon	ε
+x,equiv	≡
+x,eta	η
+x,exists	∃
+x,flat	♭
+x,forall	∀
+x,ftrt	∜
+x,gamma	γ
+x,ge	≥
+x,geq	≥
+x,gg	≫
+x,ggamma	Γ
+x,hbar	ℏ
+x,iff	⇔
+x,iiiint	⨌
+x,iiint	∭
+x,iint	∬
+x,imath	ı
+x,in	∈
+x,infty	∞
+x,int	∫
+x,intersect	∩
+x,into	↪
+x,iota	ι
+x,kappa	κ
+x,lambda	λ
+x,langle	⟨
+x,ldots	…
+x,le	≤
+x,leadsto	↝
+x,left	←
+x,leftrightarrow	↔
+x,leq	≤
+x,lfloor	⌊
+x,ll	≪
+x,llambda	Λ
+x,lsemi	⋉
+x,mapsto	↦
+x,mid	∣
+x,mu	μ
+x,multimap	⊸
+x,n=	≠
+x,nabla	∇
+x,napprox	≉
+x,natural	♮
+x,ne	≠
+x,nearrow	↗
+x,neg	¬
+x,neq	≠
+x,nequiv	≢
+x,nexists	∄
+x,ni	∋
+x,nin	∉
+x,nparallel	∦
+x,nsubset	⊄
+x,nsuper	⊅
+x,nu	ν
+x,nwarrow	↖
+x,n~~	≉
+x,o	∘
+x,odiv	⊘
+x,odot	⊙
+x,oiiint	∰
+x,oiint	∯
+x,oint	∮
+x,omega	ω
+x,ominus	⊖
+x,oomega	Ω
+x,oplus	⊕
+x,or	∨
+x,otimes	⊗
+x,par	⅋
+x,parallel	∥
+x,partial	∂
+x,perp	⊥
+x,phi	φ
+x,pi	π
+x,pitchfork	⋔
+x,pm	±
+x,powerset	℘
+x,pphi	Φ
+x,ppi	Π
+x,ppsi	Ψ
+x,prec	≺
+x,preceq	≼
+x,prod	∏
+x,prop	∷
+x,propto	∝
+x,psi	ψ
+x,qed	▪`∎
+x,rangle	⟩
+x,ratio	∶
+x,rfloor	⌋
+x,rho	ρ
+x,right	→
+x,ring	∘
+x,root	√
+x,rsemi	⋊
+x,scrA	𝒜
+x,scrB	ℬ
+x,scrC	𝒞
+x,scrD	𝒟
+x,scrE	ℰ
+x,scrF	ℱ
+x,scrG	𝒢
+x,scrH	ℋ
+x,scrI	ℐ
+x,scrJ	𝒥
+x,scrK	𝒦
+x,scrL	ℒ
+x,scrM	ℳ
+x,scrN	𝒩
+x,scrO	𝒪
+x,scrP	𝒫
+x,scrQ	𝒬
+x,scrR	ℛ
+x,scrS	𝒮
+x,scrT	𝒯
+x,scrU	𝒰
+x,scrV	𝒱
+x,scrW	𝒲
+x,scrX	𝒳
+x,scrY	𝒴
+x,scrZ	𝒵
+x,scriptp	℘
+x,searrow	↘
+x,sharp	♯
+x,sigma	σ
+x,sim	∼
+x,simeq	≃
+x,sqcap	⊓
+x,sqcup	⊔
+x,sqrt	√
+x,ssigma	Σ
+x,star	⋆
+x,stile	⊢
+x,subset	⊂
+x,subseteq	⊆
+x,succ	≻
+x,succeq	≽
+x,sum	∑
+x,super	⊃
+x,supereq	⊇
+x,supset	⊃
+x,surd	√
+x,swarrow	↙
+x,tau	τ
+x,th	þ
+x,theta	θ
+x,times	×
+x,to	→
+x,top	⊤
+x,triangleleft	◅
+x,triangleright	▻
+x,ttheta	Θ
+x,union	∪
+x,up	↑
+x,uparrow	↑
+x,uplus	⊎
+x,upsilon	υ
+x,urdots	⋰
+x,uuparrow	⇑
+x,vdash	⊢
+x,vee	∨
+x,vvdash	⊩
+x,vvvdash	⊪
+x,wedge	∧
+x,wp	℘
+x,xbar	x̄
+x,xi	ξ
+x,xxi	Ξ
+x,zeta	ζ
+x,|-	⊢
+x,|->	↦
+x,|=	⊨
+x,|>	▻
+x,|_	⌊
+x,||-	⊩
+x,|||-	⊪
+x,~	∼
+x,~=	≅`≃
+x,~~	≈
+xenon	ERR[e,xe]
+y	yes
+yeah	ERR[yh]
+yes	ERR[y]
+yh	yeah
+you	ERR[u]
+you're	ERR[u']
+your	ERR[ur]
+ytterbium	ERR[e,yb]
+yttrium	ERR[e,y]
+zero	ERR[n0]
+zeroth	ERR[o0]
+zinc	ERR[e,zn]
+zirconium	ERR[e,zr]
+ENDCHARACTER
