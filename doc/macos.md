@@ -20,8 +20,10 @@ There are two versions:
 ## Usage
 
 Switch to the Lesshand input method, type an abbreviation, and press space. For
-example, to get "the", type `l` and then space. Press space again to type a
-space. To type a word that is not an abbreviation, type it and press enter.
+example, to get "the", type `l` and then space. Pressing space only selects the
+expansion, so expansions include a trailing space (delete it before
+punctuation). Symbols from the `x` namespace don't. To type a word that is not
+an abbreviation, type it and press enter.
 
 When an abbreviation has several expansions (such as `x,^a`, which can be `ᵃ`
 or `ᴬ`), the input method offers each of them as a candidate.
