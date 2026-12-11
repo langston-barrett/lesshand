@@ -90,7 +90,7 @@ files = ["*.py"]
 name = "cargo clippy"
 cmd = "cargo clippy --color=always --all-targets -- --deny warnings"
 files = ["*.rs"]
-granularity = "batch"
+args = "none"
 configs = ["Cargo.toml"]
 fix = "cargo clippy --color=always --allow-dirty --fix"
 
@@ -98,7 +98,7 @@ fix = "cargo clippy --color=always --allow-dirty --fix"
 name = "cargo fmt"
 cmd = "cargo fmt -- --color=always --"
 files = ["*.rs"]
-granularity = "batch"
+args = "none"
 configs = ["Cargo.toml"]
 check = "cargo fmt --check"
 
@@ -132,4 +132,5 @@ fix = "ttlint --fix --"
 name = "xref"
 cmd = "./scripts/lint/xref.py  --"
 files = ["*"]
-granularity = "batch"
+args = "all"
+include_unchanged = true
