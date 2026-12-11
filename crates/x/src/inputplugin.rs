@@ -95,7 +95,43 @@ fn table(strict: bool) -> Table {
             add(&mut table, long.to_string(), format!("ERR[{short}]"));
         }
     }
+    add_punctuation(&mut table);
     table
+}
+
+/// Punctuation that may directly follow an abbreviation
+const PUNCTUATION: &[char] = &['!', ',', '.', ':', ';', '?'];
+
+/// Duplicate each entry with punctuation, e.g., `u.` for "you. ".
+///
+/// Without these, the punctuation would come after the trailing space. The
+/// punctuation is followed by a space, like a word.
+fn add_punctuation(table: &mut Table) {
+    let keys = table
+        .keys()
+        .map(|k| k.to_lowercase())
+        .collect::<HashSet<_>>();
+    let mut punctuated = Table::new();
+    for (input, outputs) in table.iter() {
+        for p in PUNCTUATION {
+            let input = format!("{input}{p}");
+            assert!(
+                !keys.contains(&input.to_lowercase()),
+                "{input} is ambiguous"
+            );
+            let outputs = outputs
+                .iter()
+                .map(|o| format!("{}{p} ", o.trim_end_matches(' ')))
+                .collect();
+            punctuated.insert(input, outputs);
+        }
+    }
+    // Punctuation is now part of the input, so it needs its own entries
+    for p in PUNCTUATION {
+        assert!(!keys.contains(&p.to_string()));
+        punctuated.insert(p.to_string(), vec![format!("{p} ")]);
+    }
+    table.extend(punctuated);
 }
 
 fn render(prompt: &str, table: &Table) -> String {
@@ -188,6 +224,19 @@ mod test {
             Some(vec!["ᵃ".to_string(), "ᴬ".to_string()])
         );
         assert_eq!(get(false, "the"), None);
+    }
+
+    #[test]
+    fn punctuation() {
+        assert_eq!(get(false, "u."), Some(vec!["you. ".to_string()]));
+        assert_eq!(get(false, ";l?"), Some(vec!["The? ".to_string()]));
+        assert_eq!(get(false, ",ty!"), Some(vec!["thank you! ".to_string()]));
+        assert_eq!(get(false, "x,"), Some(vec!["not, ".to_string()]));
+        assert_eq!(get(false, "c,us"), Some(vec!["United States ".to_string()]));
+        assert_eq!(get(false, "x,alpha:"), Some(vec!["α: ".to_string()]));
+        assert_eq!(get(false, "."), Some(vec![". ".to_string()]));
+        assert_eq!(get(false, "u.."), None);
+        assert_eq!(get(true, "the;"), Some(vec!["ERR[l]; ".to_string()]));
     }
 
     #[test]
