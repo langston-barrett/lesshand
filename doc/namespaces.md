@@ -413,7 +413,7 @@ zirconium --> e,zr
 ## LaTeX (`x`)  <!-- def: latex -->
 
 Mathematical and other symbols are abbreviated by their (approximate) LaTeX
-names. These are adapted from Andrej Bauer's [LaTeX input method for
+names. Most of these are adapted from Andrej Bauer's [LaTeX input method for
 macOS][bauer]. Unlike other abbreviations, these may contain punctuation. When
 an abbreviation is listed with several symbols, the decoder uses the first one.
 
@@ -808,4 +808,62 @@ x̄ --> x,xbar
 ⌊ --> x,|_
 ⌋ --> x,rfloor
 ⌋ --> x,_|
+Υ --> x,uupsilon
+ε --> x,varepsilon
+φ --> x,varphi
+ϑ --> x,vartheta
+ϖ --> x,varpi
+ϱ --> x,varrho
+ς --> x,varsigma
+ᶠ --> x,^f
+ₕ --> x,_h
+ₖ --> x,_k
+ₗ --> x,_l
+ₘ --> x,_m
+ₙ --> x,_n
+ₚ --> x,_p
+ₛ --> x,_s
+ₜ --> x,_t
+∖ --> x,setminus
+∉ --> x,notin
+⊇ --> x,supseteq
+⊊ --> x,subsetneq
+⊋ --> x,supsetneq
+⊑ --> x,sqsubseteq
+⊒ --> x,sqsupseteq
+∅ --> x,varnothing
+∤ --> x,nmid
+≲ --> x,lesssim
+≳ --> x,gtrsim
+⊣ --> x,dashv
+⊨ --> x,models
+∴ --> x,therefore
+∓ --> x,mp
+⋃ --> x,bigcup
+⋂ --> x,bigcap
+⨁ --> x,bigoplus
+⨂ --> x,bigotimes
+⋁ --> x,bigvee
+⋀ --> x,bigwedge
+∐ --> x,coprod
+∧ --> x,land
+∨ --> x,lor
+¬ --> x,lnot
+⟹ --> x,implies
+⇐ --> x,Leftarrow
+← --> x,gets
+↪ --> x,hookrightarrow
+⟶ --> x,longrightarrow
+⟼ --> x,longmapsto
+⌈ --> x,lceil
+⌉ --> x,rceil
+⋮ --> x,vdots
+⋱ --> x,ddots
+† --> x,dagger
+‡ --> x,ddagger
+′ --> x,prime
+△ --> x,triangle
+✓ --> x,checkmark
+ä --> x,"a
+ü --> x,"u
 ```
