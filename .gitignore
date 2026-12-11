@@ -2,6 +2,7 @@
 .ruff_cache
 *.html
 *.txt
+!/macos/*.txt
 target/
 
 .lun
