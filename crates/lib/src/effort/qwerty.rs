@@ -611,12 +611,8 @@ pub fn qwerty_effort(s: &str) -> Option<u64> {
     let mut effort = 0;
     let mut last = None;
     for c in s.chars() {
-        if let Some(two) = two_key_effort(last, c) {
-            effort += two;
-            last = Some(c);
-        } else {
-            return None;
-        }
+        effort += two_key_effort(last, c)?;
+        last = Some(c);
     }
     Some(effort)
 }
