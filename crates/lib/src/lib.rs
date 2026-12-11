@@ -3,6 +3,7 @@ pub mod ambiguity;
 pub mod dec;
 pub mod effort;
 pub mod enc;
+pub mod latex;
 pub mod mem;
 pub mod reqs;
 mod score;

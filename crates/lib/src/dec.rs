@@ -2,12 +2,39 @@ use std::{borrow::Cow, cmp::max};
 
 use crate::{
     abbrev::{ABBREVS, char_is_valid_in_abbrev_tgt},
+    latex::{self, LATEX},
     suffix::SUFFIXES,
 };
 
 #[must_use]
 pub fn dec_with_default_rules(s: &str) -> String {
     dec(ABBREVS, s)
+}
+
+/// Find the longest LaTeX abbreviation at the start of `p`.
+///
+/// Returns the symbol and the length of the abbreviation.
+fn dec_latex(p: &[u8]) -> Option<(&'static str, usize)> {
+    if !p.starts_with(latex::PREFIX.as_bytes()) {
+        return None;
+    }
+    let mut best: Option<(&'static str, usize)> = None;
+    for (sym, short) in LATEX {
+        let s = short.as_bytes();
+        if !p.starts_with(s) {
+            continue;
+        }
+        // Don't stop in the middle of a word, e.g., `x,in` in `x,inch`
+        let ends_in_alnum = s.last().is_some_and(u8::is_ascii_alphanumeric);
+        if ends_in_alnum && p.get(s.len()).is_some_and(u8::is_ascii_alphanumeric) {
+            continue;
+        }
+        // `>` rather than `>=`: the first symbol for an abbreviation wins
+        if best.is_none_or(|(_, len)| s.len() > len) {
+            best = Some((sym, s.len()));
+        }
+    }
+    best
 }
 
 #[must_use]
@@ -22,6 +49,12 @@ fn do_dec(abbrevs: &[(Cow<'_, str>, Cow<'_, str>, u64)], s: &str) -> String {
                 result.extend(chunk.as_bytes());
                 continue 'expanded;
             }
+        }
+
+        if let Some((sym, len)) = dec_latex(p) {
+            p = &p[len..];
+            result.extend(sym.as_bytes());
+            continue;
         }
 
         let first_punct = p
@@ -85,11 +118,14 @@ pub fn dec(abbrevs: &[(&str, &str, u64)], s: &str) -> String {
 
 #[cfg(test)]
 mod test {
+    use std::collections::HashSet;
+
     use expect_test::expect;
 
     use crate::{
         abbrev::{ABBREVS, SUPER_COMMON},
         enc::enc_with_default_rules,
+        latex::LATEX,
     };
 
     use super::dec_with_default_rules;
@@ -103,6 +139,37 @@ mod test {
         for (long, short, _savings) in ABBREVS.iter().copied() {
             assert_eq!(d(short), long);
         }
+    }
+
+    #[test]
+    fn dec_latex() {
+        let mut seen = HashSet::new();
+        for (sym, short) in LATEX.iter().copied() {
+            // Only the first symbol for each abbreviation is decoded
+            if seen.insert(short) {
+                assert_eq!(d(short), sym, "{short}");
+            }
+        }
+    }
+
+    #[test]
+    fn dec_latex_in_context() {
+        assert_eq!(d("x,alpha x,to x,beta"), "α → β");
+        assert_eq!(d("(x,forall x,in x,NN)."), "(∀ ∈ ℕ).");
+        assert_eq!(d("x,|->x,^2, x,qed"), "↦², ▪");
+        assert_eq!(d("x,1/2, x,_1"), "½, ₁");
+    }
+
+    #[test]
+    fn dec_latex_not_in_middle_of_word() {
+        assert_eq!(d("x,inch"), "x,inch");
+        assert_eq!(d("x,^23"), "not,^23");
+    }
+
+    #[test]
+    fn dec_latex_prefix_alone() {
+        assert_eq!(d("x, u"), "not, you");
+        assert_eq!(d("x,"), "not,");
     }
 
     #[test]
