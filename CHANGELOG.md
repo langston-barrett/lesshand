@@ -9,6 +9,7 @@
 ### Added
 
 - LaTeX symbols, in the new `x` namespace
+- Espanso match files
 - Input methods for macOS
 
 ## [0.1.0] - 2025-08-04

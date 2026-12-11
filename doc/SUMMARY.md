@@ -25,6 +25,7 @@
 # Software
 
 - [Command-line interface](cli.md)
+- [Espanso](espanso.md)
 - [macOS input method](macos.md)
 
 # Developer documentation

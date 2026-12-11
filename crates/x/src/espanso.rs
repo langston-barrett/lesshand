@@ -1,0 +1,278 @@
+//! Generate [Espanso] match files for Lesshand.
+//!
+//! See `doc/espanso.md`.
+//!
+//! [Espanso]: https://espanso.org
+
+use std::{
+    collections::{BTreeMap, BTreeSet},
+    error::Error,
+    fmt::Write as _,
+    fs,
+    path::PathBuf,
+};
+
+use lesshand::{abbrev::ABBREVS, latex::LATEX};
+
+/// Generate the Espanso match files in `espanso/`
+#[derive(Debug, clap::Args)]
+pub(crate) struct Config {}
+
+// ref: espanso-separators
+/// Espanso's default `word_separators`, minus `,`, `'`, and `;`, which appear
+/// in Lesshand abbreviations (e.g., `c,us`, `u'`, and `;l`).
+const SEPARATORS: &[char] = &[
+    ' ', '.', '?', '!', '\r', '\n', '\t', '"', '\x0c', '(', ')', '[', ']', '{', '}', '<', '>', ':',
+    '\u{a0}',
+];
+
+/// Punctuation that isn't a separator, so needs its own matches, e.g., `u,`
+const PUNCTUATION: &[char] = &[',', ';'];
+
+struct File {
+    name: &'static str,
+    strict: bool,
+}
+
+const FILES: &[File] = &[
+    File {
+        name: "lesshand.yml",
+        strict: false,
+    },
+    File {
+        name: "lesshand-strict.yml",
+        strict: true,
+    },
+];
+
+fn dir() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../espanso")
+}
+
+fn cap(s: &str) -> String {
+    let (f, r) = s.split_at(1);
+    format!("{}{r}", f.to_ascii_uppercase())
+}
+
+/// Map from trigger to replacement
+type Matches = BTreeMap<String, String>;
+
+fn insert(matches: &mut Matches, trigger: String, replace: String) {
+    assert!(
+        !matches.contains_key(&trigger),
+        "duplicate trigger: {trigger}"
+    );
+    matches.insert(trigger, replace);
+}
+
+fn base(strict: bool) -> Matches {
+    let mut matches = Matches::new();
+    for (long, short, _) in ABBREVS {
+        insert(&mut matches, short.to_string(), long.to_string());
+        // Capitalization, see `lesshand::enc::add_caps`
+        insert(&mut matches, format!(";{short}"), cap(long));
+    }
+    for (sym, short) in LATEX {
+        // Espanso would ask which of several symbols to use. Instead, use the
+        // first, like the decoder.
+        if !matches.contains_key(*short) {
+            insert(&mut matches, short.to_string(), sym.to_string());
+        }
+    }
+    if strict {
+        // In strict mode, typing a word that has an abbreviation produces an
+        // error. Phrases can't be checked, as their first word would fire.
+        for (long, short, _) in ABBREVS {
+            if !long.bytes().all(|b| b.is_ascii_alphabetic() || b == b'\'') {
+                continue;
+            }
+            insert(&mut matches, long.to_string(), format!("ERR[{short}]"));
+            let capped = cap(long);
+            if capped != *long {
+                insert(&mut matches, capped, format!("ERR[;{short}]"));
+            }
+        }
+    }
+    matches
+}
+
+/// Returns the matches, and the triggers that are left out because they would
+/// prevent others from ever firing.
+fn matches(strict: bool) -> (Matches, BTreeSet<String>) {
+    let base = base(strict);
+    let mut matches = base.clone();
+    for (trigger, replace) in &base {
+        for p in PUNCTUATION {
+            insert(
+                &mut matches,
+                format!("{trigger}{p}"),
+                format!("{replace}{p}"),
+            );
+        }
+    }
+    // Espanso expands a trigger as soon as a separator follows it, so a trigger
+    // followed by a separator can't be a prefix of another. For example, `x,<-`
+    // would fire on the `>` in `x,<->`.
+    let shadowing = matches
+        .keys()
+        .filter(|trigger| {
+            SEPARATORS.iter().any(|s| {
+                let prefix = format!("{trigger}{s}");
+                matches
+                    .range(prefix.clone()..)
+                    .next()
+                    .is_some_and(|(k, _)| k.starts_with(&prefix))
+            })
+        })
+        .cloned()
+        .collect::<BTreeSet<_>>();
+    for trigger in &shadowing {
+        matches.remove(trigger);
+        for p in PUNCTUATION {
+            matches.remove(&format!("{trigger}{p}"));
+        }
+    }
+    (matches, shadowing)
+}
+
+/// A YAML double-quoted string
+fn yaml(s: &str) -> String {
+    let mut out = String::from('"');
+    for c in s.chars() {
+        match c {
+            '"' => out.push_str("\\\""),
+            '\\' => out.push_str("\\\\"),
+            '\t' => out.push_str("\\t"),
+            '\n' => out.push_str("\\n"),
+            '\r' => out.push_str("\\r"),
+            c if c.is_control() || c == '\u{a0}' => {
+                let c = u32::from(c);
+                assert!(c <= 0xff);
+                write!(out, "\\x{c:02x}").unwrap();
+            }
+            c => out.push(c),
+        }
+    }
+    out.push('"');
+    out
+}
+
+fn separators() -> String {
+    let seps = SEPARATORS
+        .iter()
+        .map(|c| yaml(&c.to_string()))
+        .collect::<Vec<_>>()
+        .join(", ");
+    format!("word_separators: [{seps}]")
+}
+
+fn generate(file: &File) -> String {
+    let mut s = String::new();
+    writeln!(s, "# Lesshand for Espanso, generated by `./x espanso`.").unwrap();
+    writeln!(s, "#").unwrap();
+    writeln!(
+        s,
+        "# Requires this setting in Espanso's `config/default.yml`:"
+    )
+    .unwrap();
+    writeln!(s, "#").unwrap();
+    writeln!(s, "#     {}", separators()).unwrap();
+    writeln!(s, "#").unwrap();
+    writeln!(
+        s,
+        "# See https://langston-barrett.github.io/lesshand/espanso"
+    )
+    .unwrap();
+    writeln!(s).unwrap();
+    writeln!(s, "matches:").unwrap();
+    for (trigger, replace) in matches(file.strict).0 {
+        // Espanso would treat these as variables
+        assert!(!replace.contains("{{"), "{replace}");
+        writeln!(
+            s,
+            "  - {{ trigger: {}, replace: {}, word: true }}",
+            yaml(&trigger),
+            yaml(&replace)
+        )
+        .unwrap();
+    }
+    s
+}
+
+pub(crate) fn go(_conf: Config) -> Result<(), Box<dyn Error>> {
+    let dir = dir();
+    fs::create_dir_all(&dir)?;
+    for file in FILES {
+        fs::write(dir.join(file.name), generate(file))?;
+    }
+    Ok(())
+}
+
+#[cfg(test)]
+mod test {
+    use std::fs;
+
+    use expect_test::expect;
+
+    use super::{FILES, dir, generate, matches, separators};
+
+    fn get(strict: bool, trigger: &str) -> Option<String> {
+        matches(strict).0.get(trigger).cloned()
+    }
+
+    #[test]
+    fn up_to_date() {
+        for file in FILES {
+            let path = dir().join(file.name);
+            let on_disk = fs::read_to_string(&path).unwrap_or_default();
+            assert!(
+                on_disk == generate(file),
+                "{} is out of date, run `./x espanso`",
+                path.display()
+            );
+        }
+    }
+
+    #[test]
+    fn documented() {
+        const DOC: &str = include_str!("../../../doc/espanso.md");
+        assert!(DOC.contains(&separators()), "{}", separators());
+    }
+
+    #[test]
+    fn shadowing() {
+        let expected = expect![[r#"
+            x,
+            x,<-
+            x,<=
+            x,|-"#]];
+        let (_, shadowing) = matches(true);
+        expected.assert_eq(&shadowing.into_iter().collect::<Vec<_>>().join("\n"));
+        assert_eq!(matches(false).1, matches(true).1);
+    }
+
+    #[test]
+    fn normal() {
+        assert_eq!(get(false, "l").as_deref(), Some("the"));
+        assert_eq!(get(false, ";l").as_deref(), Some("The"));
+        assert_eq!(get(false, "l,").as_deref(), Some("the,"));
+        assert_eq!(get(false, ";l;").as_deref(), Some("The;"));
+        assert_eq!(get(false, "u'").as_deref(), Some("you're"));
+        assert_eq!(get(false, ",ty").as_deref(), Some("thank you"));
+        assert_eq!(get(false, "c,us").as_deref(), Some("United States"));
+        assert_eq!(get(false, "x,alpha").as_deref(), Some("α"));
+        assert_eq!(get(false, "x,^a").as_deref(), Some("ᵃ"));
+        assert_eq!(get(false, "the"), None);
+    }
+
+    #[test]
+    fn strict() {
+        assert_eq!(get(true, "l").as_deref(), Some("the"));
+        assert_eq!(get(true, "the").as_deref(), Some("ERR[l]"));
+        assert_eq!(get(true, "The").as_deref(), Some("ERR[;l]"));
+        assert_eq!(get(true, "the,").as_deref(), Some("ERR[l],"));
+        assert_eq!(get(true, "I").as_deref(), Some("ERR[i]"));
+        assert_eq!(get(true, "isn't").as_deref(), Some("ERR[s']"));
+        assert_eq!(get(true, "thank"), None);
+    }
+}
