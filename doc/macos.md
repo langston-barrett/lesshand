@@ -21,9 +21,11 @@ There are two versions:
 
 Switch to the Lesshand input method, type an abbreviation, and press space. For
 example, to get "the", type `l` and then space. Pressing space only selects the
-expansion, so expansions include a trailing space (delete it before
-punctuation). Symbols from the `x` namespace don't. To type a word that is not
-an abbreviation, type it and press enter.
+expansion, so expansions include a trailing space. Symbols from the `x`
+namespace don't. To follow an abbreviation with punctuation, type it before the
+space: `u.` and space give "you. ", with the space after the period. This works
+for `,`, `.`, `:`, `;`, `?`, and `!`. To type a word that is not an
+abbreviation, type it and press enter.
 
 When an abbreviation has several expansions (such as `x,^a`, which can be `ᵃ`
 or `ᴬ`), the input method offers each of them as a candidate.
