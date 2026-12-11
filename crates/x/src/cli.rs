@@ -7,6 +7,7 @@ pub(crate) struct Cli {
 #[derive(Debug, clap::Subcommand)]
 pub(crate) enum Command {
     Empty(crate::empty::Config),
+    Espanso(crate::espanso::Config),
     Inputplugin(crate::inputplugin::Config),
     Whitespace(crate::whitespace::Config),
     Xref(crate::xref::Config),
