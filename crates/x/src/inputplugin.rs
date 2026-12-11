@@ -65,10 +65,13 @@ fn add(table: &mut Table, input: String, output: String) {
 
 fn table(strict: bool) -> Table {
     let mut table = Table::new();
+    // Pressing space selects an expansion without typing a space. Words are
+    // usually followed by a space, so include one. Symbols often aren't (e.g.,
+    // `x²`), so don't.
     for (long, short, _) in ABBREVS {
-        add(&mut table, short.to_string(), long.to_string());
+        add(&mut table, short.to_string(), format!("{long} "));
         // Capitalization, see `lesshand::enc::add_caps`
-        add(&mut table, format!(";{short}"), cap(long));
+        add(&mut table, format!(";{short}"), format!("{} ", cap(long)));
     }
     for (sym, short) in LATEX {
         add(&mut table, short.to_string(), sym.to_string());
@@ -176,9 +179,9 @@ mod test {
 
     #[test]
     fn normal() {
-        assert_eq!(get(false, "l"), Some(vec!["the".to_string()]));
-        assert_eq!(get(false, ";l"), Some(vec!["The".to_string()]));
-        assert_eq!(get(false, ",ty"), Some(vec!["thank you".to_string()]));
+        assert_eq!(get(false, "l"), Some(vec!["the ".to_string()]));
+        assert_eq!(get(false, ";l"), Some(vec!["The ".to_string()]));
+        assert_eq!(get(false, ",ty"), Some(vec!["thank you ".to_string()]));
         assert_eq!(get(false, "x,alpha"), Some(vec!["α".to_string()]));
         assert_eq!(
             get(false, "x,^a"),
@@ -189,10 +192,10 @@ mod test {
 
     #[test]
     fn strict() {
-        assert_eq!(get(true, "l"), Some(vec!["the".to_string()]));
+        assert_eq!(get(true, "l"), Some(vec!["the ".to_string()]));
         assert_eq!(get(true, "the"), Some(vec!["ERR[l]".to_string()]));
         assert_eq!(get(true, "The"), None);
-        assert_eq!(get(true, "i"), Some(vec!["I".to_string()]));
+        assert_eq!(get(true, "i"), Some(vec!["I ".to_string()]));
         assert_eq!(get(true, "I"), None);
         assert_eq!(get(true, "isn't"), Some(vec!["ERR[s']".to_string()]));
         assert_eq!(get(true, "Monday"), Some(vec!["ERR[mond]".to_string()]));

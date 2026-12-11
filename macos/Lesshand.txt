@@ -7,1640 +7,1640 @@ DELIMITER: `
 VALIDINPUTKEY: "'+,-/0123456789;<=>ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz|~
 TERMINPUTKEY: 
 BEGINCHARACTER
-,afaik	as far as I know
-,ak	Alaska
-,al	Alabama
-,ar	Arkansas
-,az	Arizona
-,bk	Brooklyn
-,brb	be right back
-,ca	California
-,cdmx	Mexico City
-,chi	Chicago
-,co	Colorado
-,ct	Connecticut
-,de	Delaware
-,fl	Florida
-,fr	for real
-,fyi	for your information
-,ga	Georgia
-,hi	Hawaii
-,ia	Iowa
-,icymi	in case you missed it
-,id	Idaho
-,idc	I don't care
-,idk	I don't know
-,iirc	if I remember correctly
-,iiuc	if I understand correctly
-,il	Illinois
-,ily	I love you
-,ilysm	I love you so much
-,imho	in my honest opinion
-,imo	in my opinion
-,in	Indiana
-,jk	just kidding
-,ks	Kansas
-,ky	Kentucky
-,la	Louisiana
-,lax	Los Angeles
-,lgtm	looks good to me
-,lon	London
-,ma	Massachusetts
-,md	Maryland
-,me	Maine
-,mi	Michigan
-,mn	Minnesota
-,mo	Missouri
-,ms	Mississippi
-,mt	Montana
-,nc	North Carolina
-,nd	North Dakota
-,ne	Nebraska
-,nh	New Hampshire
-,nj	New Jersey
-,nm	New Mexico
-,np	no problem
-,nv	Nevada
-,ny	New York
-,nyc	New York City
-,ofc	of course
-,oh	Ohio
-,ok	Oklahoma
-,omw	on my way
-,or	Oregon
-,pa	Pennsylvania
-,pdx	Portland
-,ri	Rhode Island
-,rn	right now
-,sc	South Carolina
-,sd	South Dakota
-,sea	Seattle
-,stl	St Louis
-,tbh	to be honest
-,tn	Tennessee
-,ttyl	talk to you later
-,ttys	talk to you soon
-,tx	Texas
-,ty	thank you
-,tysm	thank you so much
-,ut	Utah
-,va	Virginia
-,vt	Vermont
-,wa	Washington
-,wi	Wisconsin
-,wrt	with respect to
-,wv	West Virginia
-,wy	Wyoming
-,yw	you're welcome
-;,afaik	As far as I know
-;,ak	Alaska
-;,al	Alabama
-;,ar	Arkansas
-;,az	Arizona
-;,bk	Brooklyn
-;,brb	Be right back
-;,ca	California
-;,cdmx	Mexico City
-;,chi	Chicago
-;,co	Colorado
-;,ct	Connecticut
-;,de	Delaware
-;,fl	Florida
-;,fr	For real
-;,fyi	For your information
-;,ga	Georgia
-;,hi	Hawaii
-;,ia	Iowa
-;,icymi	In case you missed it
-;,id	Idaho
-;,idc	I don't care
-;,idk	I don't know
-;,iirc	If I remember correctly
-;,iiuc	If I understand correctly
-;,il	Illinois
-;,ily	I love you
-;,ilysm	I love you so much
-;,imho	In my honest opinion
-;,imo	In my opinion
-;,in	Indiana
-;,jk	Just kidding
-;,ks	Kansas
-;,ky	Kentucky
-;,la	Louisiana
-;,lax	Los Angeles
-;,lgtm	Looks good to me
-;,lon	London
-;,ma	Massachusetts
-;,md	Maryland
-;,me	Maine
-;,mi	Michigan
-;,mn	Minnesota
-;,mo	Missouri
-;,ms	Mississippi
-;,mt	Montana
-;,nc	North Carolina
-;,nd	North Dakota
-;,ne	Nebraska
-;,nh	New Hampshire
-;,nj	New Jersey
-;,nm	New Mexico
-;,np	No problem
-;,nv	Nevada
-;,ny	New York
-;,nyc	New York City
-;,ofc	Of course
-;,oh	Ohio
-;,ok	Oklahoma
-;,omw	On my way
-;,or	Oregon
-;,pa	Pennsylvania
-;,pdx	Portland
-;,ri	Rhode Island
-;,rn	Right now
-;,sc	South Carolina
-;,sd	South Dakota
-;,sea	Seattle
-;,stl	St Louis
-;,tbh	To be honest
-;,tn	Tennessee
-;,ttyl	Talk to you later
-;,ttys	Talk to you soon
-;,tx	Texas
-;,ty	Thank you
-;,tysm	Thank you so much
-;,ut	Utah
-;,va	Virginia
-;,vt	Vermont
-;,wa	Washington
-;,wi	Wisconsin
-;,wrt	With respect to
-;,wv	West Virginia
-;,wy	Wyoming
-;,yw	You're welcome
-;abt	About
-;acty	Actually
-;addr	Address
-;af	After
-;ai'	Ain't
-;al	Also
-;appt	Appointment
-;appt'	Appointment's
-;appts	Appointments
-;appts'	Appointments'
-;apr	April
-;apr'	April's
-;aprs	Aprils
-;aprs'	Aprils'
-;aptm	Apartment
-;aptm'	Apartment's
-;aptms	Apartments
-;aptms'	Apartments'
-;ard	Around
-;aug	August
-;aug'	August's
-;augs	Augusts
-;augs'	Augusts'
-;b	Be
-;b,atl	Atlanta Hawks
-;b,bkn	Brooklyn Nets
-;b,bos	Boston Celtics
-;b,cha	Charlotte Hornets
-;b,chi	Chicago Bulls
-;b,cle	Cleveland Cavaliers
-;b,dal	Dallas Mavericks
-;b,den	Denver Nuggets
-;b,det	Detroit Pistons
-;b,gsw	Golden State Warriors
-;b,hou	Houston Rockets
-;b,ind	Indiana Pacers
-;b,lac	Los Angeles Clippers
-;b,lal	Los Angeles Lakers
-;b,mem	Memphis Grizzlies
-;b,mia	Miami Heat
-;b,mil	Milwaukee Bucks
-;b,min	Minnesota Timberwolves
-;b,nba	National Basketball Association
-;b,nop	New Orleans Pelicans
-;b,nyk	New York Knicks
-;b,okc	Oklahoma City Thunder
-;b,orl	Orlando Magic
-;b,phx	Phoenix Suns
-;b,por	Portland Trail Blazers
-;b,sac	Sacramento Kings
-;b,sas	San Antonio Spurs
-;b,tor	Toronto Raptors
-;b,uta	Utah Jazz
-;b,was	Washington Wizards
-;bb	Baby
-;bb'	Baby's
-;bbs	Babies
-;bbs'	Babies'
-;bc	Because
-;bf	Before
-;bil	Billion
-;bil'	Billion's
-;bils	Billions
-;bils'	Billions'
-;bn	Been
-;bt	But
-;bw	Between
-;c	Can
-;c'	Can't
-;c,ad	Andorra
-;c,ae	United Arab Emirates
-;c,af	Afghanistan
-;c,ag	Antigua and Barbuda
-;c,ai	Anguilla
-;c,al	Albania
-;c,am	Armenia
-;c,an	Netherlands Antilles
-;c,ao	Angola
-;c,aq	Antarctica
-;c,ar	Argentina
-;c,as	American Samoa
-;c,at	Austria
-;c,au	Australia
-;c,aw	Aruba
-;c,az	Azerbaijan
-;c,ba	Bosnia and Herzegovina
-;c,bb	Barbados
-;c,bd	Bangladesh
-;c,be	Belgium
-;c,bf	Burkina Faso
-;c,bg	Bulgaria
-;c,bh	Bahrain
-;c,bi	Burundi
-;c,bj	Benin
-;c,bm	Bermuda
-;c,bn	Brunei
-;c,bo	Bolivia
-;c,br	Brazil
-;c,bs	Bahamas
-;c,bt	Bhutan
-;c,bv	Bouvet Island
-;c,bw	Botswana
-;c,by	Belarus
-;c,bz	Belize
-;c,ca	Canada
-;c,cc	Coc
-;c,cd	Democratic Republic of the Congo
-;c,cf	Central African Republic
-;c,cg	Congo
-;c,ch	Switzerland
-;c,ci	Ivory Coast
-;c,ck	Cook Islands
-;c,cl	Chile
-;c,cm	Cameroon
-;c,cn	China
-;c,co	Colombia
-;c,cr	Costa Rica
-;c,cu	Cuba
-;c,cv	Cape Verde
-;c,cx	Christmas Island
-;c,cy	Cyprus
-;c,cz	Czech Republic
-;c,de	Germany
-;c,dj	Djibouti
-;c,dk	Denmark
-;c,dm	Dominica
-;c,do	Dominican Republic
-;c,dz	Algeria
-;c,ec	Ecuador
-;c,ee	Estonia
-;c,eg	Egypt
-;c,eh	Western Sahara
-;c,er	Eritrea
-;c,es	Spain
-;c,et	Ethiopia
-;c,fi	Finland
-;c,fj	Fiji
-;c,fk	Falkland Islands
-;c,fm	Micronesia
-;c,fo	Faroe Islands
-;c,fr	France
-;c,ga	Gabon
-;c,gb	United Kingdom
-;c,gd	Grenada
-;c,gf	French Guiana
-;c,gg	Guernsey
-;c,gh	Ghana
-;c,gi	Gibraltar
-;c,gl	Greenland
-;c,gm	Gambia
-;c,gn	Guinea
-;c,gp	Guadeloupe
-;c,gq	Equatorial Guinea
-;c,gr	Greece
-;c,gs	South Georgia and the South Sandwich Islands
-;c,gt	Guatemala
-;c,gu	Guam
-;c,gy	Guyana
-;c,hk	Hong Kong
-;c,hm	Heard Island and McDonald Islands
-;c,hn	Honduras
-;c,hr	Croatia
-;c,ht	Haiti
-;c,hu	Hungary
-;c,id	Indonesia
-;c,ie	Ireland
-;c,il	Israel
-;c,im	Isle of Man
-;c,in	India
-;c,io	British Indian Ocean Territory
-;c,iq	Iraq
-;c,ir	Iran
-;c,is	Iceland
-;c,it	Italy
-;c,je	Jersey
-;c,jm	Jamaica
-;c,jo	Jordan
-;c,jp	Japan
-;c,ke	Kenya
-;c,kg	Kyrgyzstan
-;c,kh	Cambodia
-;c,ki	Kiribati
-;c,km	Comoros
-;c,kn	Saint Kitts and Nevis
-;c,kp	Democratic People's Republic of Korea
-;c,kr	South Korea
-;c,kw	Kuwait
-;c,ky	Cayman Islands
-;c,kz	Kazakhstan
-;c,la	Laos
-;c,lb	Lebanon
-;c,lc	Saint Lucia
-;c,li	Liechtenstein
-;c,lk	Sri Lanka
-;c,lr	Liberia
-;c,ls	Lesotho
-;c,lt	Lithuania
-;c,lu	Luxembourg
-;c,lv	Latvia
-;c,ly	Libya
-;c,ma	Morocco
-;c,mc	Monaco
-;c,md	Moldova
-;c,me	Montenegro
-;c,mg	Madagascar
-;c,mh	Marshall Islands
-;c,mk	Macedonia
-;c,ml	Mali
-;c,mm	Myanmar
-;c,mn	Mongolia
-;c,mo	Macao
-;c,mp	Northern Mariana Islands
-;c,mq	Martinique
-;c,mr	Mauritania
-;c,ms	Montserrat
-;c,mt	Malta
-;c,mu	Mauritius
-;c,mv	Maldives
-;c,mw	Malawi
-;c,mx	Mexico
-;c,my	Malaysia
-;c,mz	Mozambique
-;c,na	Namibia
-;c,nc	New Caledonia
-;c,ne	Niger
-;c,nf	Norfolk Island
-;c,ng	Nigeria
-;c,ni	Nicaragua
-;c,nl	Netherlands
-;c,no	Norway
-;c,np	Nepal
-;c,nr	Nauru
-;c,nu	Niue
-;c,nz	New Zealand
-;c,om	Oman
-;c,pa	Panama
-;c,pe	Peru
-;c,pf	French Polynesia
-;c,pg	Papua New Guinea
-;c,ph	Philippines
-;c,pk	Pakistan
-;c,pl	Poland
-;c,pm	Saint Pierre and Miquelon
-;c,pn	Pitcairn
-;c,pr	Puerto Rico
-;c,ps	Palestinian Territory
-;c,pt	Portugal
-;c,pw	Palau
-;c,py	Paraguay
-;c,qa	Qatar
-;c,ro	Romania
-;c,rs	Serbia
-;c,ru	Russia
-;c,rw	Rwanda
-;c,sa	Saudi Arabia
-;c,sb	Solomon Islands
-;c,sc	Seychelles
-;c,sd	Sudan
-;c,se	Sweden
-;c,sg	Singapore
-;c,si	Slovenia
-;c,sj	Svalbard and Jan Mayen
-;c,sk	Slovakia
-;c,sl	Sierra Leone
-;c,sm	San Marino
-;c,sn	Senegal
-;c,so	Somalia
-;c,sr	Suriname
-;c,ss	South Sudan
-;c,st	Sao Tome and Principe
-;c,sv	El Salvador
-;c,sy	Syrian Arab Republic
-;c,sz	Swaziland
-;c,tc	Turks and Caicos Islands
-;c,td	Chad
-;c,tf	French Southern Territories
-;c,tg	Togo
-;c,th	Thailand
-;c,tj	Tajikistan
-;c,tk	Tokelau
-;c,tm	Turkmenistan
-;c,tn	Tunisia
-;c,to	Tonga
-;c,tr	Turkey
-;c,tt	Trinidad and Tobago
-;c,tv	Tuvalu
-;c,tw	Taiwan
-;c,tz	Tanzania
-;c,ua	Ukraine
-;c,ug	Uganda
-;c,um	United States Minor Outlying Islands
-;c,us	United States
-;c,uy	Uruguay
-;c,uz	Uzbekistan
-;c,va	Vatican City
-;c,vc	St Vincent and the Grenadines
-;c,ve	Venezuela
-;c,vg	British Virgin Islands
-;c,vi	US Virgin Islands
-;c,vn	Vietnam
-;c,vu	Vanuatu
-;c,wf	Wallis and Futuna
-;c,ws	Samoa
-;c,ye	Yemen
-;c,yt	Mayotte
-;c,za	South Africa
-;c,zm	Zambia
-;c,zw	Zimbabwe
-;cd	Could
-;cd'	Couldn't
-;ctx	Context
-;ctx'	Context's
-;ctxs'	Contexts'
-;cx	Complex
-;d	And
-;dec	December
-;dec'	December's
-;decs	Decembers
-;decs'	Decembers'
-;dept	Department
-;dept'	Department's
-;depts	Departments
-;depts'	Departments'
-;di'	Didn't
-;dn	Down
-;do'	Don't
-;doz	Dozen
-;doz'	Dozen's
-;dozs	Dozens
-;dozs'	Dozens'
-;e	They
-;e,ac	Actinium
-;e,ag	Silver
-;e,al	Aluminum
-;e,am	Americium
-;e,ar	Argon
-;e,as	Arsenic
-;e,at	Astatine
-;e,au	Gold
-;e,b	Boron
-;e,ba	Barium
-;e,be	Beryllium
-;e,bh	Bohrium
-;e,bi	Bismuth
-;e,bk	Berkelium
-;e,br	Bromine
-;e,c	Carbon
-;e,ca	Calcium
-;e,cd	Cadmium
-;e,ce	Cerium
-;e,cf	Californium
-;e,cl	Chlorine
-;e,cm	Curium
-;e,cn	Copernicium
-;e,co	Cobalt
-;e,cr	Chromium
-;e,cs	Cesium
-;e,cu	Copper
-;e,db	Dubnium
-;e,ds	Darmstadtium
-;e,dy	Dysprosium
-;e,er	Erbium
-;e,es	Einsteinium
-;e,eu	Europium
-;e,f	Fluorine
-;e,fe	Iron
-;e,fl	Flerovium
-;e,fm	Fermium
-;e,fr	Francium
-;e,ga	Gallium
-;e,gd	Gadolinium
-;e,ge	Germanium
-;e,h	Hydrogen
-;e,he	Helium
-;e,hf	Hafnium
-;e,hg	Mercury
-;e,ho	Holmium
-;e,hs	Hassium
-;e,i	Iodine
-;e,in	Indium
-;e,ir	Iridium
-;e,k	Potassium
-;e,kr	Krypton
-;e,la	Lanthanum
-;e,li	Lithium
-;e,lr	Lawrencium
-;e,lu	Lutetium
-;e,lv	Livermorium
-;e,mc	Moscovium
-;e,md	Mendelevium
-;e,mg	Magnesium
-;e,mn	Manganese
-;e,mo	Molybdenum
-;e,mt	Meitnerium
-;e,n	Nitrogen
-;e,na	Sodium
-;e,nb	Niobium
-;e,nd	Neodymium
-;e,ne	Neon
-;e,nh	Nihonium
-;e,ni	Nickel
-;e,no	Nobelium
-;e,np	Neptunium
-;e,o	Oxygen
-;e,og	Oganesson
-;e,os	Osmium
-;e,p	Phosphorus
-;e,pa	Protactinium
-;e,pb	Lead
-;e,pd	Palladium
-;e,pm	Promethium
-;e,po	Polonium
-;e,pr	Praseodymium
-;e,pt	Platinum
-;e,pu	Plutonium
-;e,ra	Radium
-;e,rb	Rubidium
-;e,re	Rhenium
-;e,rf	Rutherfordium
-;e,rg	Roentgenium
-;e,rh	Rhodium
-;e,rn	Radon
-;e,ru	Ruthenium
-;e,s	Sulfur
-;e,sb	Antimony
-;e,sc	Scandium
-;e,se	Selenium
-;e,sg	Seaborgium
-;e,si	Silicon
-;e,sm	Samarium
-;e,sn	Tin
-;e,sr	Strontium
-;e,ta	Tantalum
-;e,tb	Terbium
-;e,tc	Technetium
-;e,te	Tellurium
-;e,th	Thorium
-;e,ti	Titanium
-;e,tl	Thallium
-;e,tm	Thulium
-;e,ts	Tennessine
-;e,u	Uranium
-;e,v	Vanadium
-;e,w	Wolfram
-;e,xe	Xenon
-;e,y	Yttrium
-;e,yb	Ytterbium
-;e,zn	Zinc
-;e,zr	Zirconium
-;ee	Were
-;ee'	Weren't
-;eml	Email
-;eml'	Email's
-;emls	Emails
-;emls'	Emails'
-;esp	Especially
-;evthg	Everything
-;evthg'	Everything's
-;evy	Every
-;f	For
-;feb	February
-;feb'	February's
-;febs	Februarys
-;febs'	Februarys'
-;frid	Friday
-;frid'	Friday's
-;frids	Fridays
-;frids'	Fridays'
-;furth	Further
-;fwd	Forward
-;gd	Good
-;govt	Government
-;govt'	Government's
-;govts	Governments
-;govts'	Governments'
-;h	This
-;had'	Hadn't
-;has'	Hasn't
-;hr	Her
-;hs	His
-;hun	Hundred
-;hun'	Hundred's
-;huns	Hundreds
-;huns'	Hundreds'
-;hv	Have
-;hvq	Having
-;hw	How
-;hwv	However
-;i	I
-;id	I'd
-;il	I'll
-;im	I'm
-;info	Information
-;intl	International
-;intlly	Internationally
-;io	Into
-;ist	Interest
-;ist'	Interest's
-;istq	Interesting
-;ists	Interests
-;ists'	Interests'
-;iv	I've
-;j	Just
-;jan	January
-;jan'	January's
-;jans	Januarys
-;jans'	Januarys'
-;jul	July
-;jul'	July's
-;juls	Julys
-;juls'	Julys'
-;jun	June
-;jun'	June's
-;juns	Junes
-;juns'	Junes'
-;k	Okay
-;kp	Keep
-;kpq	Keeping
-;kw	Know
-;kwq	Knowing
-;kwqly	Knowingly
-;l	The
-;lil	Little
-;lilst	Littlest
-;ll	Will
-;ll'	Willn't
-;m	From
-;mar	March
-;mar'	March's
-;mars	Marchs
-;mars'	Marchs'
-;maxm	Maximum
-;maxm'	Maximum's
-;maxz	Maximize
-;maxzq	Maximizing
-;mgmt	Management
-;mgmt'	Management's
-;mh	Much
-;mil	Million
-;mil'	Million's
-;mils	Millions
-;mils'	Millions'
-;minm	Minimum
-;minm'	Minimum's
-;minz	Minimize
-;minzq	Minimizing
-;mjr	Major
-;mkt	Market
-;mkt'	Market's
-;mktq	Marketing
-;mkts	Markets
-;mkts'	Markets'
-;mnr	Minor
-;mond	Monday
-;mond'	Monday's
-;monds	Mondays
-;monds'	Mondays'
-;mtg	Meeting
-;mtg'	Meeting's
-;mtgs	Meetings
-;mtgs'	Meetings'
-;must'	Mustn't
-;mv	Move
-;mv'	Move's
-;mvq	Moving
-;mvs	Moves
-;mvs'	Moves'
-;n	No
-;n0	Zero
-;n1	One
-;n10	Ten
-;n11	Eleven
-;n12	Twelve
-;n13	Thirteen
-;n14	Fourteen
-;n15	Fifteen
-;n16	Sixteen
-;n17	Seventeen
-;n18	Eighteen
-;n19	Nineteen
-;n2	Two
-;n20	Twenty
-;n3	Three
-;n4	Four
-;n5	Five
-;n6	Six
-;n7	Seven
-;n8	Eight
-;n9	Nine
-;nd	Need
-;nd'	Needn't
-;nov	November
-;nov'	November's
-;novs	Novembers
-;novs'	Novembers'
-;nv	Never
-;o	Of
-;o0	Zeroth
-;o1	First
-;o10	Tenth
-;o11	Eleventh
-;o12	Twelfth
-;o13	Thirteenth
-;o14	Fourteenth
-;o15	Fifteenth
-;o16	Sixteenth
-;o17	Seventeenth
-;o18	Eighteenth
-;o19	Nineteenth
-;o2	Second
-;o20	Twentieth
-;o3	Third
-;o4	Fourth
-;o5	Fifth
-;o6	Sixth
-;o7	Seventh
-;o8	Eighth
-;o9	Ninth
-;oct	October
-;oct'	October's
-;octs	Octobers
-;octs'	Octobers'
-;org	Organization
-;org'	Organization's
-;orgs	Organizations
-;orgs'	Organizations'
-;oth	Other
-;oth'	Other's
-;othq	Othering
-;oths	Others
-;oths'	Others'
-;othw	Otherwise
-;ought'	Oughtn't
-;ov	Over
-;oy	Only
-;pls	Please
-;ppl	People
-;ppl'	People's
-;pres	President
-;pres'	President's
-;press'	Presidents'
-;q	Question
-;q'	Question's
-;qq	Questioning
-;qs	Questions
-;qs'	Questions'
-;r	Are
-;r'	Aren't
-;reqm	Requirement
-;reqm'	Requirement's
-;reqms	Requirements
-;reqms'	Requirements'
-;rly	Really
-;rqst	Request
-;rqst'	Request's
-;rqsts	Requests
-;rqsts'	Requests'
-;rt	Right
-;rt'	Right's
-;rtq	Righting
-;rts	Rights
-;rts'	Rights'
-;s	Is
-;s'	Isn't
-;satd	Saturday
-;satd'	Saturday's
-;satds	Saturdays
-;satds'	Saturdays'
-;sd	Should
-;sd'	Shouldn't
-;sep	September
-;sep'	September's
-;seps	Septembers
-;seps'	Septembers'
-;sev	Several
-;smth	Something
-;smth'	Something's
-;smths	Somethings
-;smths'	Somethings'
-;sund	Sunday
-;sund'	Sunday's
-;sunds	Sundays
-;sunds'	Sundays'
-;svc	Service
-;svc'	Service's
-;svcs	Services
-;svcs'	Services'
-;t	To
-;tg	Thing
-;tg'	Thing's
-;tgs	Things
-;tgs'	Things'
-;tho	Though
-;thou	Thousand
-;thous	Thousands
-;thous'	Thousands's
-;thouss'	Thousandss'
-;thro	Through
-;thur	Thursday
-;thur'	Thursday's
-;thurs	Thursdays
-;thurs'	Thursdays'
-;tks	Thanks
-;tmrw	Tomorrow
-;tn	Tonight
-;tn'	Tonight's
-;tog	Together
-;tril	Trillion
-;tril'	Trillion's
-;trils	Trillions
-;trils'	Trillions'
-;tt	That
-;tues	Tuesday
-;tues'	Tuesday's
-;tuess	Tuesdays
-;tuess'	Tuesdays'
-;u	You
-;u'	You're
-;ur	Your
-;v	Very
-;w	Was
-;w'	Wasn't
-;wd	Would
-;wd'	Wouldn't
-;weds	Wednesday
-;weds'	Wednesday's
-;wedss	Wednesdays
-;wedss'	Wednesdays'
-;wo	Without
-;wo'	Won't
-;x	Not
-;y	Yes
-;yh	Yeah
-abt	about
-acty	actually
-addr	address
-af	after
-ai'	ain't
-al	also
-appt	appointment
-appt'	appointment's
-appts	appointments
-appts'	appointments'
-apr	April
-apr'	April's
-aprs	Aprils
-aprs'	Aprils'
-aptm	apartment
-aptm'	apartment's
-aptms	apartments
-aptms'	apartments'
-ard	around
-aug	August
-aug'	August's
-augs	Augusts
-augs'	Augusts'
-b	be
-b,atl	Atlanta Hawks
-b,bkn	Brooklyn Nets
-b,bos	Boston Celtics
-b,cha	Charlotte Hornets
-b,chi	Chicago Bulls
-b,cle	Cleveland Cavaliers
-b,dal	Dallas Mavericks
-b,den	Denver Nuggets
-b,det	Detroit Pistons
-b,gsw	Golden State Warriors
-b,hou	Houston Rockets
-b,ind	Indiana Pacers
-b,lac	Los Angeles Clippers
-b,lal	Los Angeles Lakers
-b,mem	Memphis Grizzlies
-b,mia	Miami Heat
-b,mil	Milwaukee Bucks
-b,min	Minnesota Timberwolves
-b,nba	National Basketball Association
-b,nop	New Orleans Pelicans
-b,nyk	New York Knicks
-b,okc	Oklahoma City Thunder
-b,orl	Orlando Magic
-b,phx	Phoenix Suns
-b,por	Portland Trail Blazers
-b,sac	Sacramento Kings
-b,sas	San Antonio Spurs
-b,tor	Toronto Raptors
-b,uta	Utah Jazz
-b,was	Washington Wizards
-bb	baby
-bb'	baby's
-bbs	babies
-bbs'	babies'
-bc	because
-bf	before
-bil	billion
-bil'	billion's
-bils	billions
-bils'	billions'
-bn	been
-bt	but
-bw	between
-c	can
-c'	can't
-c,ad	Andorra
-c,ae	United Arab Emirates
-c,af	Afghanistan
-c,ag	Antigua and Barbuda
-c,ai	Anguilla
-c,al	Albania
-c,am	Armenia
-c,an	Netherlands Antilles
-c,ao	Angola
-c,aq	Antarctica
-c,ar	Argentina
-c,as	American Samoa
-c,at	Austria
-c,au	Australia
-c,aw	Aruba
-c,az	Azerbaijan
-c,ba	Bosnia and Herzegovina
-c,bb	Barbados
-c,bd	Bangladesh
-c,be	Belgium
-c,bf	Burkina Faso
-c,bg	Bulgaria
-c,bh	Bahrain
-c,bi	Burundi
-c,bj	Benin
-c,bm	Bermuda
-c,bn	Brunei
-c,bo	Bolivia
-c,br	Brazil
-c,bs	Bahamas
-c,bt	Bhutan
-c,bv	Bouvet Island
-c,bw	Botswana
-c,by	Belarus
-c,bz	Belize
-c,ca	Canada
-c,cc	Coc
-c,cd	Democratic Republic of the Congo
-c,cf	Central African Republic
-c,cg	Congo
-c,ch	Switzerland
-c,ci	Ivory Coast
-c,ck	Cook Islands
-c,cl	Chile
-c,cm	Cameroon
-c,cn	China
-c,co	Colombia
-c,cr	Costa Rica
-c,cu	Cuba
-c,cv	Cape Verde
-c,cx	Christmas Island
-c,cy	Cyprus
-c,cz	Czech Republic
-c,de	Germany
-c,dj	Djibouti
-c,dk	Denmark
-c,dm	Dominica
-c,do	Dominican Republic
-c,dz	Algeria
-c,ec	Ecuador
-c,ee	Estonia
-c,eg	Egypt
-c,eh	Western Sahara
-c,er	Eritrea
-c,es	Spain
-c,et	Ethiopia
-c,fi	Finland
-c,fj	Fiji
-c,fk	Falkland Islands
-c,fm	Micronesia
-c,fo	Faroe Islands
-c,fr	France
-c,ga	Gabon
-c,gb	United Kingdom
-c,gd	Grenada
-c,gf	French Guiana
-c,gg	Guernsey
-c,gh	Ghana
-c,gi	Gibraltar
-c,gl	Greenland
-c,gm	Gambia
-c,gn	Guinea
-c,gp	Guadeloupe
-c,gq	Equatorial Guinea
-c,gr	Greece
-c,gs	South Georgia and the South Sandwich Islands
-c,gt	Guatemala
-c,gu	Guam
-c,gy	Guyana
-c,hk	Hong Kong
-c,hm	Heard Island and McDonald Islands
-c,hn	Honduras
-c,hr	Croatia
-c,ht	Haiti
-c,hu	Hungary
-c,id	Indonesia
-c,ie	Ireland
-c,il	Israel
-c,im	Isle of Man
-c,in	India
-c,io	British Indian Ocean Territory
-c,iq	Iraq
-c,ir	Iran
-c,is	Iceland
-c,it	Italy
-c,je	Jersey
-c,jm	Jamaica
-c,jo	Jordan
-c,jp	Japan
-c,ke	Kenya
-c,kg	Kyrgyzstan
-c,kh	Cambodia
-c,ki	Kiribati
-c,km	Comoros
-c,kn	Saint Kitts and Nevis
-c,kp	Democratic People's Republic of Korea
-c,kr	South Korea
-c,kw	Kuwait
-c,ky	Cayman Islands
-c,kz	Kazakhstan
-c,la	Laos
-c,lb	Lebanon
-c,lc	Saint Lucia
-c,li	Liechtenstein
-c,lk	Sri Lanka
-c,lr	Liberia
-c,ls	Lesotho
-c,lt	Lithuania
-c,lu	Luxembourg
-c,lv	Latvia
-c,ly	Libya
-c,ma	Morocco
-c,mc	Monaco
-c,md	Moldova
-c,me	Montenegro
-c,mg	Madagascar
-c,mh	Marshall Islands
-c,mk	Macedonia
-c,ml	Mali
-c,mm	Myanmar
-c,mn	Mongolia
-c,mo	Macao
-c,mp	Northern Mariana Islands
-c,mq	Martinique
-c,mr	Mauritania
-c,ms	Montserrat
-c,mt	Malta
-c,mu	Mauritius
-c,mv	Maldives
-c,mw	Malawi
-c,mx	Mexico
-c,my	Malaysia
-c,mz	Mozambique
-c,na	Namibia
-c,nc	New Caledonia
-c,ne	Niger
-c,nf	Norfolk Island
-c,ng	Nigeria
-c,ni	Nicaragua
-c,nl	Netherlands
-c,no	Norway
-c,np	Nepal
-c,nr	Nauru
-c,nu	Niue
-c,nz	New Zealand
-c,om	Oman
-c,pa	Panama
-c,pe	Peru
-c,pf	French Polynesia
-c,pg	Papua New Guinea
-c,ph	Philippines
-c,pk	Pakistan
-c,pl	Poland
-c,pm	Saint Pierre and Miquelon
-c,pn	Pitcairn
-c,pr	Puerto Rico
-c,ps	Palestinian Territory
-c,pt	Portugal
-c,pw	Palau
-c,py	Paraguay
-c,qa	Qatar
-c,ro	Romania
-c,rs	Serbia
-c,ru	Russia
-c,rw	Rwanda
-c,sa	Saudi Arabia
-c,sb	Solomon Islands
-c,sc	Seychelles
-c,sd	Sudan
-c,se	Sweden
-c,sg	Singapore
-c,si	Slovenia
-c,sj	Svalbard and Jan Mayen
-c,sk	Slovakia
-c,sl	Sierra Leone
-c,sm	San Marino
-c,sn	Senegal
-c,so	Somalia
-c,sr	Suriname
-c,ss	South Sudan
-c,st	Sao Tome and Principe
-c,sv	El Salvador
-c,sy	Syrian Arab Republic
-c,sz	Swaziland
-c,tc	Turks and Caicos Islands
-c,td	Chad
-c,tf	French Southern Territories
-c,tg	Togo
-c,th	Thailand
-c,tj	Tajikistan
-c,tk	Tokelau
-c,tm	Turkmenistan
-c,tn	Tunisia
-c,to	Tonga
-c,tr	Turkey
-c,tt	Trinidad and Tobago
-c,tv	Tuvalu
-c,tw	Taiwan
-c,tz	Tanzania
-c,ua	Ukraine
-c,ug	Uganda
-c,um	United States Minor Outlying Islands
-c,us	United States
-c,uy	Uruguay
-c,uz	Uzbekistan
-c,va	Vatican City
-c,vc	St Vincent and the Grenadines
-c,ve	Venezuela
-c,vg	British Virgin Islands
-c,vi	US Virgin Islands
-c,vn	Vietnam
-c,vu	Vanuatu
-c,wf	Wallis and Futuna
-c,ws	Samoa
-c,ye	Yemen
-c,yt	Mayotte
-c,za	South Africa
-c,zm	Zambia
-c,zw	Zimbabwe
-cd	could
-cd'	couldn't
-ctx	context
-ctx'	context's
-ctxs'	contexts'
-cx	complex
-d	and
-dec	December
-dec'	December's
-decs	Decembers
-decs'	Decembers'
-dept	department
-dept'	department's
-depts	departments
-depts'	departments'
-di'	didn't
-dn	down
-do'	don't
-doz	dozen
-doz'	dozen's
-dozs	dozens
-dozs'	dozens'
-e	they
-e,ac	actinium
-e,ag	silver
-e,al	aluminum
-e,am	americium
-e,ar	argon
-e,as	arsenic
-e,at	astatine
-e,au	gold
-e,b	boron
-e,ba	barium
-e,be	beryllium
-e,bh	bohrium
-e,bi	bismuth
-e,bk	berkelium
-e,br	bromine
-e,c	carbon
-e,ca	calcium
-e,cd	cadmium
-e,ce	cerium
-e,cf	californium
-e,cl	chlorine
-e,cm	curium
-e,cn	copernicium
-e,co	cobalt
-e,cr	chromium
-e,cs	cesium
-e,cu	copper
-e,db	dubnium
-e,ds	darmstadtium
-e,dy	dysprosium
-e,er	erbium
-e,es	einsteinium
-e,eu	europium
-e,f	fluorine
-e,fe	iron
-e,fl	flerovium
-e,fm	fermium
-e,fr	francium
-e,ga	gallium
-e,gd	gadolinium
-e,ge	germanium
-e,h	hydrogen
-e,he	helium
-e,hf	hafnium
-e,hg	mercury
-e,ho	holmium
-e,hs	hassium
-e,i	iodine
-e,in	indium
-e,ir	iridium
-e,k	potassium
-e,kr	krypton
-e,la	lanthanum
-e,li	lithium
-e,lr	lawrencium
-e,lu	lutetium
-e,lv	livermorium
-e,mc	moscovium
-e,md	mendelevium
-e,mg	magnesium
-e,mn	manganese
-e,mo	molybdenum
-e,mt	meitnerium
-e,n	nitrogen
-e,na	sodium
-e,nb	niobium
-e,nd	neodymium
-e,ne	neon
-e,nh	nihonium
-e,ni	nickel
-e,no	nobelium
-e,np	neptunium
-e,o	oxygen
-e,og	oganesson
-e,os	osmium
-e,p	phosphorus
-e,pa	protactinium
-e,pb	lead
-e,pd	palladium
-e,pm	promethium
-e,po	polonium
-e,pr	praseodymium
-e,pt	platinum
-e,pu	plutonium
-e,ra	radium
-e,rb	rubidium
-e,re	rhenium
-e,rf	rutherfordium
-e,rg	roentgenium
-e,rh	rhodium
-e,rn	radon
-e,ru	ruthenium
-e,s	sulfur
-e,sb	antimony
-e,sc	scandium
-e,se	selenium
-e,sg	seaborgium
-e,si	silicon
-e,sm	samarium
-e,sn	tin
-e,sr	strontium
-e,ta	tantalum
-e,tb	terbium
-e,tc	technetium
-e,te	tellurium
-e,th	thorium
-e,ti	titanium
-e,tl	thallium
-e,tm	thulium
-e,ts	tennessine
-e,u	uranium
-e,v	vanadium
-e,w	wolfram
-e,xe	xenon
-e,y	yttrium
-e,yb	ytterbium
-e,zn	zinc
-e,zr	zirconium
-ee	were
-ee'	weren't
-eml	email
-eml'	email's
-emls	emails
-emls'	emails'
-esp	especially
-evthg	everything
-evthg'	everything's
-evy	every
-f	for
-feb	February
-feb'	February's
-febs	Februarys
-febs'	Februarys'
-frid	Friday
-frid'	Friday's
-frids	Fridays
-frids'	Fridays'
-furth	further
-fwd	forward
-gd	good
-govt	government
-govt'	government's
-govts	governments
-govts'	governments'
-h	this
-had'	hadn't
-has'	hasn't
-hr	her
-hs	his
-hun	hundred
-hun'	hundred's
-huns	hundreds
-huns'	hundreds'
-hv	have
-hvq	having
-hw	how
-hwv	however
-i	I
-id	I'd
-il	I'll
-im	I'm
-info	information
-intl	international
-intlly	internationally
-io	into
-ist	interest
-ist'	interest's
-istq	interesting
-ists	interests
-ists'	interests'
-iv	I've
-j	just
-jan	January
-jan'	January's
-jans	Januarys
-jans'	Januarys'
-jul	July
-jul'	July's
-juls	Julys
-juls'	Julys'
-jun	June
-jun'	June's
-juns	Junes
-juns'	Junes'
-k	okay
-kp	keep
-kpq	keeping
-kw	know
-kwq	knowing
-kwqly	knowingly
-l	the
-lil	little
-lilst	littlest
-ll	will
-ll'	willn't
-m	from
-mar	March
-mar'	March's
-mars	Marchs
-mars'	Marchs'
-maxm	maximum
-maxm'	maximum's
-maxz	maximize
-maxzq	maximizing
-mgmt	management
-mgmt'	management's
-mh	much
-mil	million
-mil'	million's
-mils	millions
-mils'	millions'
-minm	minimum
-minm'	minimum's
-minz	minimize
-minzq	minimizing
-mjr	major
-mkt	market
-mkt'	market's
-mktq	marketing
-mkts	markets
-mkts'	markets'
-mnr	minor
-mond	Monday
-mond'	Monday's
-monds	Mondays
-monds'	Mondays'
-mtg	meeting
-mtg'	meeting's
-mtgs	meetings
-mtgs'	meetings'
-must'	mustn't
-mv	move
-mv'	move's
-mvq	moving
-mvs	moves
-mvs'	moves'
-n	no
-n0	zero
-n1	one
-n10	ten
-n11	eleven
-n12	twelve
-n13	thirteen
-n14	fourteen
-n15	fifteen
-n16	sixteen
-n17	seventeen
-n18	eighteen
-n19	nineteen
-n2	two
-n20	twenty
-n3	three
-n4	four
-n5	five
-n6	six
-n7	seven
-n8	eight
-n9	nine
-nd	need
-nd'	needn't
-nov	November
-nov'	November's
-novs	Novembers
-novs'	Novembers'
-nv	never
-o	of
-o0	zeroth
-o1	first
-o10	tenth
-o11	eleventh
-o12	twelfth
-o13	thirteenth
-o14	fourteenth
-o15	fifteenth
-o16	sixteenth
-o17	seventeenth
-o18	eighteenth
-o19	nineteenth
-o2	second
-o20	twentieth
-o3	third
-o4	fourth
-o5	fifth
-o6	sixth
-o7	seventh
-o8	eighth
-o9	ninth
-oct	October
-oct'	October's
-octs	Octobers
-octs'	Octobers'
-org	organization
-org'	organization's
-orgs	organizations
-orgs'	organizations'
-oth	other
-oth'	other's
-othq	othering
-oths	others
-oths'	others'
-othw	otherwise
-ought'	oughtn't
-ov	over
-oy	only
-pls	please
-ppl	people
-ppl'	people's
-pres	president
-pres'	president's
-press'	presidents'
-q	question
-q'	question's
-qq	questioning
-qs	questions
-qs'	questions'
-r	are
-r'	aren't
-reqm	requirement
-reqm'	requirement's
-reqms	requirements
-reqms'	requirements'
-rly	really
-rqst	request
-rqst'	request's
-rqsts	requests
-rqsts'	requests'
-rt	right
-rt'	right's
-rtq	righting
-rts	rights
-rts'	rights'
-s	is
-s'	isn't
-satd	Saturday
-satd'	Saturday's
-satds	Saturdays
-satds'	Saturdays'
-sd	should
-sd'	shouldn't
-sep	September
-sep'	September's
-seps	Septembers
-seps'	Septembers'
-sev	several
-smth	something
-smth'	something's
-smths	somethings
-smths'	somethings'
-sund	Sunday
-sund'	Sunday's
-sunds	Sundays
-sunds'	Sundays'
-svc	service
-svc'	service's
-svcs	services
-svcs'	services'
-t	to
-tg	thing
-tg'	thing's
-tgs	things
-tgs'	things'
-tho	though
-thou	thousand
-thous	thousands
-thous'	thousands's
-thouss'	thousandss'
-thro	through
-thur	Thursday
-thur'	Thursday's
-thurs	Thursdays
-thurs'	Thursdays'
-tks	thanks
-tmrw	tomorrow
-tn	tonight
-tn'	tonight's
-tog	together
-tril	trillion
-tril'	trillion's
-trils	trillions
-trils'	trillions'
-tt	that
-tues	Tuesday
-tues'	Tuesday's
-tuess	Tuesdays
-tuess'	Tuesdays'
-u	you
-u'	you're
-ur	your
-v	very
-w	was
-w'	wasn't
-wd	would
-wd'	wouldn't
-weds	Wednesday
-weds'	Wednesday's
-wedss	Wednesdays
-wedss'	Wednesdays'
-wo	without
-wo'	won't
-x	not
+,afaik	as far as I know 
+,ak	Alaska 
+,al	Alabama 
+,ar	Arkansas 
+,az	Arizona 
+,bk	Brooklyn 
+,brb	be right back 
+,ca	California 
+,cdmx	Mexico City 
+,chi	Chicago 
+,co	Colorado 
+,ct	Connecticut 
+,de	Delaware 
+,fl	Florida 
+,fr	for real 
+,fyi	for your information 
+,ga	Georgia 
+,hi	Hawaii 
+,ia	Iowa 
+,icymi	in case you missed it 
+,id	Idaho 
+,idc	I don't care 
+,idk	I don't know 
+,iirc	if I remember correctly 
+,iiuc	if I understand correctly 
+,il	Illinois 
+,ily	I love you 
+,ilysm	I love you so much 
+,imho	in my honest opinion 
+,imo	in my opinion 
+,in	Indiana 
+,jk	just kidding 
+,ks	Kansas 
+,ky	Kentucky 
+,la	Louisiana 
+,lax	Los Angeles 
+,lgtm	looks good to me 
+,lon	London 
+,ma	Massachusetts 
+,md	Maryland 
+,me	Maine 
+,mi	Michigan 
+,mn	Minnesota 
+,mo	Missouri 
+,ms	Mississippi 
+,mt	Montana 
+,nc	North Carolina 
+,nd	North Dakota 
+,ne	Nebraska 
+,nh	New Hampshire 
+,nj	New Jersey 
+,nm	New Mexico 
+,np	no problem 
+,nv	Nevada 
+,ny	New York 
+,nyc	New York City 
+,ofc	of course 
+,oh	Ohio 
+,ok	Oklahoma 
+,omw	on my way 
+,or	Oregon 
+,pa	Pennsylvania 
+,pdx	Portland 
+,ri	Rhode Island 
+,rn	right now 
+,sc	South Carolina 
+,sd	South Dakota 
+,sea	Seattle 
+,stl	St Louis 
+,tbh	to be honest 
+,tn	Tennessee 
+,ttyl	talk to you later 
+,ttys	talk to you soon 
+,tx	Texas 
+,ty	thank you 
+,tysm	thank you so much 
+,ut	Utah 
+,va	Virginia 
+,vt	Vermont 
+,wa	Washington 
+,wi	Wisconsin 
+,wrt	with respect to 
+,wv	West Virginia 
+,wy	Wyoming 
+,yw	you're welcome 
+;,afaik	As far as I know 
+;,ak	Alaska 
+;,al	Alabama 
+;,ar	Arkansas 
+;,az	Arizona 
+;,bk	Brooklyn 
+;,brb	Be right back 
+;,ca	California 
+;,cdmx	Mexico City 
+;,chi	Chicago 
+;,co	Colorado 
+;,ct	Connecticut 
+;,de	Delaware 
+;,fl	Florida 
+;,fr	For real 
+;,fyi	For your information 
+;,ga	Georgia 
+;,hi	Hawaii 
+;,ia	Iowa 
+;,icymi	In case you missed it 
+;,id	Idaho 
+;,idc	I don't care 
+;,idk	I don't know 
+;,iirc	If I remember correctly 
+;,iiuc	If I understand correctly 
+;,il	Illinois 
+;,ily	I love you 
+;,ilysm	I love you so much 
+;,imho	In my honest opinion 
+;,imo	In my opinion 
+;,in	Indiana 
+;,jk	Just kidding 
+;,ks	Kansas 
+;,ky	Kentucky 
+;,la	Louisiana 
+;,lax	Los Angeles 
+;,lgtm	Looks good to me 
+;,lon	London 
+;,ma	Massachusetts 
+;,md	Maryland 
+;,me	Maine 
+;,mi	Michigan 
+;,mn	Minnesota 
+;,mo	Missouri 
+;,ms	Mississippi 
+;,mt	Montana 
+;,nc	North Carolina 
+;,nd	North Dakota 
+;,ne	Nebraska 
+;,nh	New Hampshire 
+;,nj	New Jersey 
+;,nm	New Mexico 
+;,np	No problem 
+;,nv	Nevada 
+;,ny	New York 
+;,nyc	New York City 
+;,ofc	Of course 
+;,oh	Ohio 
+;,ok	Oklahoma 
+;,omw	On my way 
+;,or	Oregon 
+;,pa	Pennsylvania 
+;,pdx	Portland 
+;,ri	Rhode Island 
+;,rn	Right now 
+;,sc	South Carolina 
+;,sd	South Dakota 
+;,sea	Seattle 
+;,stl	St Louis 
+;,tbh	To be honest 
+;,tn	Tennessee 
+;,ttyl	Talk to you later 
+;,ttys	Talk to you soon 
+;,tx	Texas 
+;,ty	Thank you 
+;,tysm	Thank you so much 
+;,ut	Utah 
+;,va	Virginia 
+;,vt	Vermont 
+;,wa	Washington 
+;,wi	Wisconsin 
+;,wrt	With respect to 
+;,wv	West Virginia 
+;,wy	Wyoming 
+;,yw	You're welcome 
+;abt	About 
+;acty	Actually 
+;addr	Address 
+;af	After 
+;ai'	Ain't 
+;al	Also 
+;appt	Appointment 
+;appt'	Appointment's 
+;appts	Appointments 
+;appts'	Appointments' 
+;apr	April 
+;apr'	April's 
+;aprs	Aprils 
+;aprs'	Aprils' 
+;aptm	Apartment 
+;aptm'	Apartment's 
+;aptms	Apartments 
+;aptms'	Apartments' 
+;ard	Around 
+;aug	August 
+;aug'	August's 
+;augs	Augusts 
+;augs'	Augusts' 
+;b	Be 
+;b,atl	Atlanta Hawks 
+;b,bkn	Brooklyn Nets 
+;b,bos	Boston Celtics 
+;b,cha	Charlotte Hornets 
+;b,chi	Chicago Bulls 
+;b,cle	Cleveland Cavaliers 
+;b,dal	Dallas Mavericks 
+;b,den	Denver Nuggets 
+;b,det	Detroit Pistons 
+;b,gsw	Golden State Warriors 
+;b,hou	Houston Rockets 
+;b,ind	Indiana Pacers 
+;b,lac	Los Angeles Clippers 
+;b,lal	Los Angeles Lakers 
+;b,mem	Memphis Grizzlies 
+;b,mia	Miami Heat 
+;b,mil	Milwaukee Bucks 
+;b,min	Minnesota Timberwolves 
+;b,nba	National Basketball Association 
+;b,nop	New Orleans Pelicans 
+;b,nyk	New York Knicks 
+;b,okc	Oklahoma City Thunder 
+;b,orl	Orlando Magic 
+;b,phx	Phoenix Suns 
+;b,por	Portland Trail Blazers 
+;b,sac	Sacramento Kings 
+;b,sas	San Antonio Spurs 
+;b,tor	Toronto Raptors 
+;b,uta	Utah Jazz 
+;b,was	Washington Wizards 
+;bb	Baby 
+;bb'	Baby's 
+;bbs	Babies 
+;bbs'	Babies' 
+;bc	Because 
+;bf	Before 
+;bil	Billion 
+;bil'	Billion's 
+;bils	Billions 
+;bils'	Billions' 
+;bn	Been 
+;bt	But 
+;bw	Between 
+;c	Can 
+;c'	Can't 
+;c,ad	Andorra 
+;c,ae	United Arab Emirates 
+;c,af	Afghanistan 
+;c,ag	Antigua and Barbuda 
+;c,ai	Anguilla 
+;c,al	Albania 
+;c,am	Armenia 
+;c,an	Netherlands Antilles 
+;c,ao	Angola 
+;c,aq	Antarctica 
+;c,ar	Argentina 
+;c,as	American Samoa 
+;c,at	Austria 
+;c,au	Australia 
+;c,aw	Aruba 
+;c,az	Azerbaijan 
+;c,ba	Bosnia and Herzegovina 
+;c,bb	Barbados 
+;c,bd	Bangladesh 
+;c,be	Belgium 
+;c,bf	Burkina Faso 
+;c,bg	Bulgaria 
+;c,bh	Bahrain 
+;c,bi	Burundi 
+;c,bj	Benin 
+;c,bm	Bermuda 
+;c,bn	Brunei 
+;c,bo	Bolivia 
+;c,br	Brazil 
+;c,bs	Bahamas 
+;c,bt	Bhutan 
+;c,bv	Bouvet Island 
+;c,bw	Botswana 
+;c,by	Belarus 
+;c,bz	Belize 
+;c,ca	Canada 
+;c,cc	Coc 
+;c,cd	Democratic Republic of the Congo 
+;c,cf	Central African Republic 
+;c,cg	Congo 
+;c,ch	Switzerland 
+;c,ci	Ivory Coast 
+;c,ck	Cook Islands 
+;c,cl	Chile 
+;c,cm	Cameroon 
+;c,cn	China 
+;c,co	Colombia 
+;c,cr	Costa Rica 
+;c,cu	Cuba 
+;c,cv	Cape Verde 
+;c,cx	Christmas Island 
+;c,cy	Cyprus 
+;c,cz	Czech Republic 
+;c,de	Germany 
+;c,dj	Djibouti 
+;c,dk	Denmark 
+;c,dm	Dominica 
+;c,do	Dominican Republic 
+;c,dz	Algeria 
+;c,ec	Ecuador 
+;c,ee	Estonia 
+;c,eg	Egypt 
+;c,eh	Western Sahara 
+;c,er	Eritrea 
+;c,es	Spain 
+;c,et	Ethiopia 
+;c,fi	Finland 
+;c,fj	Fiji 
+;c,fk	Falkland Islands 
+;c,fm	Micronesia 
+;c,fo	Faroe Islands 
+;c,fr	France 
+;c,ga	Gabon 
+;c,gb	United Kingdom 
+;c,gd	Grenada 
+;c,gf	French Guiana 
+;c,gg	Guernsey 
+;c,gh	Ghana 
+;c,gi	Gibraltar 
+;c,gl	Greenland 
+;c,gm	Gambia 
+;c,gn	Guinea 
+;c,gp	Guadeloupe 
+;c,gq	Equatorial Guinea 
+;c,gr	Greece 
+;c,gs	South Georgia and the South Sandwich Islands 
+;c,gt	Guatemala 
+;c,gu	Guam 
+;c,gy	Guyana 
+;c,hk	Hong Kong 
+;c,hm	Heard Island and McDonald Islands 
+;c,hn	Honduras 
+;c,hr	Croatia 
+;c,ht	Haiti 
+;c,hu	Hungary 
+;c,id	Indonesia 
+;c,ie	Ireland 
+;c,il	Israel 
+;c,im	Isle of Man 
+;c,in	India 
+;c,io	British Indian Ocean Territory 
+;c,iq	Iraq 
+;c,ir	Iran 
+;c,is	Iceland 
+;c,it	Italy 
+;c,je	Jersey 
+;c,jm	Jamaica 
+;c,jo	Jordan 
+;c,jp	Japan 
+;c,ke	Kenya 
+;c,kg	Kyrgyzstan 
+;c,kh	Cambodia 
+;c,ki	Kiribati 
+;c,km	Comoros 
+;c,kn	Saint Kitts and Nevis 
+;c,kp	Democratic People's Republic of Korea 
+;c,kr	South Korea 
+;c,kw	Kuwait 
+;c,ky	Cayman Islands 
+;c,kz	Kazakhstan 
+;c,la	Laos 
+;c,lb	Lebanon 
+;c,lc	Saint Lucia 
+;c,li	Liechtenstein 
+;c,lk	Sri Lanka 
+;c,lr	Liberia 
+;c,ls	Lesotho 
+;c,lt	Lithuania 
+;c,lu	Luxembourg 
+;c,lv	Latvia 
+;c,ly	Libya 
+;c,ma	Morocco 
+;c,mc	Monaco 
+;c,md	Moldova 
+;c,me	Montenegro 
+;c,mg	Madagascar 
+;c,mh	Marshall Islands 
+;c,mk	Macedonia 
+;c,ml	Mali 
+;c,mm	Myanmar 
+;c,mn	Mongolia 
+;c,mo	Macao 
+;c,mp	Northern Mariana Islands 
+;c,mq	Martinique 
+;c,mr	Mauritania 
+;c,ms	Montserrat 
+;c,mt	Malta 
+;c,mu	Mauritius 
+;c,mv	Maldives 
+;c,mw	Malawi 
+;c,mx	Mexico 
+;c,my	Malaysia 
+;c,mz	Mozambique 
+;c,na	Namibia 
+;c,nc	New Caledonia 
+;c,ne	Niger 
+;c,nf	Norfolk Island 
+;c,ng	Nigeria 
+;c,ni	Nicaragua 
+;c,nl	Netherlands 
+;c,no	Norway 
+;c,np	Nepal 
+;c,nr	Nauru 
+;c,nu	Niue 
+;c,nz	New Zealand 
+;c,om	Oman 
+;c,pa	Panama 
+;c,pe	Peru 
+;c,pf	French Polynesia 
+;c,pg	Papua New Guinea 
+;c,ph	Philippines 
+;c,pk	Pakistan 
+;c,pl	Poland 
+;c,pm	Saint Pierre and Miquelon 
+;c,pn	Pitcairn 
+;c,pr	Puerto Rico 
+;c,ps	Palestinian Territory 
+;c,pt	Portugal 
+;c,pw	Palau 
+;c,py	Paraguay 
+;c,qa	Qatar 
+;c,ro	Romania 
+;c,rs	Serbia 
+;c,ru	Russia 
+;c,rw	Rwanda 
+;c,sa	Saudi Arabia 
+;c,sb	Solomon Islands 
+;c,sc	Seychelles 
+;c,sd	Sudan 
+;c,se	Sweden 
+;c,sg	Singapore 
+;c,si	Slovenia 
+;c,sj	Svalbard and Jan Mayen 
+;c,sk	Slovakia 
+;c,sl	Sierra Leone 
+;c,sm	San Marino 
+;c,sn	Senegal 
+;c,so	Somalia 
+;c,sr	Suriname 
+;c,ss	South Sudan 
+;c,st	Sao Tome and Principe 
+;c,sv	El Salvador 
+;c,sy	Syrian Arab Republic 
+;c,sz	Swaziland 
+;c,tc	Turks and Caicos Islands 
+;c,td	Chad 
+;c,tf	French Southern Territories 
+;c,tg	Togo 
+;c,th	Thailand 
+;c,tj	Tajikistan 
+;c,tk	Tokelau 
+;c,tm	Turkmenistan 
+;c,tn	Tunisia 
+;c,to	Tonga 
+;c,tr	Turkey 
+;c,tt	Trinidad and Tobago 
+;c,tv	Tuvalu 
+;c,tw	Taiwan 
+;c,tz	Tanzania 
+;c,ua	Ukraine 
+;c,ug	Uganda 
+;c,um	United States Minor Outlying Islands 
+;c,us	United States 
+;c,uy	Uruguay 
+;c,uz	Uzbekistan 
+;c,va	Vatican City 
+;c,vc	St Vincent and the Grenadines 
+;c,ve	Venezuela 
+;c,vg	British Virgin Islands 
+;c,vi	US Virgin Islands 
+;c,vn	Vietnam 
+;c,vu	Vanuatu 
+;c,wf	Wallis and Futuna 
+;c,ws	Samoa 
+;c,ye	Yemen 
+;c,yt	Mayotte 
+;c,za	South Africa 
+;c,zm	Zambia 
+;c,zw	Zimbabwe 
+;cd	Could 
+;cd'	Couldn't 
+;ctx	Context 
+;ctx'	Context's 
+;ctxs'	Contexts' 
+;cx	Complex 
+;d	And 
+;dec	December 
+;dec'	December's 
+;decs	Decembers 
+;decs'	Decembers' 
+;dept	Department 
+;dept'	Department's 
+;depts	Departments 
+;depts'	Departments' 
+;di'	Didn't 
+;dn	Down 
+;do'	Don't 
+;doz	Dozen 
+;doz'	Dozen's 
+;dozs	Dozens 
+;dozs'	Dozens' 
+;e	They 
+;e,ac	Actinium 
+;e,ag	Silver 
+;e,al	Aluminum 
+;e,am	Americium 
+;e,ar	Argon 
+;e,as	Arsenic 
+;e,at	Astatine 
+;e,au	Gold 
+;e,b	Boron 
+;e,ba	Barium 
+;e,be	Beryllium 
+;e,bh	Bohrium 
+;e,bi	Bismuth 
+;e,bk	Berkelium 
+;e,br	Bromine 
+;e,c	Carbon 
+;e,ca	Calcium 
+;e,cd	Cadmium 
+;e,ce	Cerium 
+;e,cf	Californium 
+;e,cl	Chlorine 
+;e,cm	Curium 
+;e,cn	Copernicium 
+;e,co	Cobalt 
+;e,cr	Chromium 
+;e,cs	Cesium 
+;e,cu	Copper 
+;e,db	Dubnium 
+;e,ds	Darmstadtium 
+;e,dy	Dysprosium 
+;e,er	Erbium 
+;e,es	Einsteinium 
+;e,eu	Europium 
+;e,f	Fluorine 
+;e,fe	Iron 
+;e,fl	Flerovium 
+;e,fm	Fermium 
+;e,fr	Francium 
+;e,ga	Gallium 
+;e,gd	Gadolinium 
+;e,ge	Germanium 
+;e,h	Hydrogen 
+;e,he	Helium 
+;e,hf	Hafnium 
+;e,hg	Mercury 
+;e,ho	Holmium 
+;e,hs	Hassium 
+;e,i	Iodine 
+;e,in	Indium 
+;e,ir	Iridium 
+;e,k	Potassium 
+;e,kr	Krypton 
+;e,la	Lanthanum 
+;e,li	Lithium 
+;e,lr	Lawrencium 
+;e,lu	Lutetium 
+;e,lv	Livermorium 
+;e,mc	Moscovium 
+;e,md	Mendelevium 
+;e,mg	Magnesium 
+;e,mn	Manganese 
+;e,mo	Molybdenum 
+;e,mt	Meitnerium 
+;e,n	Nitrogen 
+;e,na	Sodium 
+;e,nb	Niobium 
+;e,nd	Neodymium 
+;e,ne	Neon 
+;e,nh	Nihonium 
+;e,ni	Nickel 
+;e,no	Nobelium 
+;e,np	Neptunium 
+;e,o	Oxygen 
+;e,og	Oganesson 
+;e,os	Osmium 
+;e,p	Phosphorus 
+;e,pa	Protactinium 
+;e,pb	Lead 
+;e,pd	Palladium 
+;e,pm	Promethium 
+;e,po	Polonium 
+;e,pr	Praseodymium 
+;e,pt	Platinum 
+;e,pu	Plutonium 
+;e,ra	Radium 
+;e,rb	Rubidium 
+;e,re	Rhenium 
+;e,rf	Rutherfordium 
+;e,rg	Roentgenium 
+;e,rh	Rhodium 
+;e,rn	Radon 
+;e,ru	Ruthenium 
+;e,s	Sulfur 
+;e,sb	Antimony 
+;e,sc	Scandium 
+;e,se	Selenium 
+;e,sg	Seaborgium 
+;e,si	Silicon 
+;e,sm	Samarium 
+;e,sn	Tin 
+;e,sr	Strontium 
+;e,ta	Tantalum 
+;e,tb	Terbium 
+;e,tc	Technetium 
+;e,te	Tellurium 
+;e,th	Thorium 
+;e,ti	Titanium 
+;e,tl	Thallium 
+;e,tm	Thulium 
+;e,ts	Tennessine 
+;e,u	Uranium 
+;e,v	Vanadium 
+;e,w	Wolfram 
+;e,xe	Xenon 
+;e,y	Yttrium 
+;e,yb	Ytterbium 
+;e,zn	Zinc 
+;e,zr	Zirconium 
+;ee	Were 
+;ee'	Weren't 
+;eml	Email 
+;eml'	Email's 
+;emls	Emails 
+;emls'	Emails' 
+;esp	Especially 
+;evthg	Everything 
+;evthg'	Everything's 
+;evy	Every 
+;f	For 
+;feb	February 
+;feb'	February's 
+;febs	Februarys 
+;febs'	Februarys' 
+;frid	Friday 
+;frid'	Friday's 
+;frids	Fridays 
+;frids'	Fridays' 
+;furth	Further 
+;fwd	Forward 
+;gd	Good 
+;govt	Government 
+;govt'	Government's 
+;govts	Governments 
+;govts'	Governments' 
+;h	This 
+;had'	Hadn't 
+;has'	Hasn't 
+;hr	Her 
+;hs	His 
+;hun	Hundred 
+;hun'	Hundred's 
+;huns	Hundreds 
+;huns'	Hundreds' 
+;hv	Have 
+;hvq	Having 
+;hw	How 
+;hwv	However 
+;i	I 
+;id	I'd 
+;il	I'll 
+;im	I'm 
+;info	Information 
+;intl	International 
+;intlly	Internationally 
+;io	Into 
+;ist	Interest 
+;ist'	Interest's 
+;istq	Interesting 
+;ists	Interests 
+;ists'	Interests' 
+;iv	I've 
+;j	Just 
+;jan	January 
+;jan'	January's 
+;jans	Januarys 
+;jans'	Januarys' 
+;jul	July 
+;jul'	July's 
+;juls	Julys 
+;juls'	Julys' 
+;jun	June 
+;jun'	June's 
+;juns	Junes 
+;juns'	Junes' 
+;k	Okay 
+;kp	Keep 
+;kpq	Keeping 
+;kw	Know 
+;kwq	Knowing 
+;kwqly	Knowingly 
+;l	The 
+;lil	Little 
+;lilst	Littlest 
+;ll	Will 
+;ll'	Willn't 
+;m	From 
+;mar	March 
+;mar'	March's 
+;mars	Marchs 
+;mars'	Marchs' 
+;maxm	Maximum 
+;maxm'	Maximum's 
+;maxz	Maximize 
+;maxzq	Maximizing 
+;mgmt	Management 
+;mgmt'	Management's 
+;mh	Much 
+;mil	Million 
+;mil'	Million's 
+;mils	Millions 
+;mils'	Millions' 
+;minm	Minimum 
+;minm'	Minimum's 
+;minz	Minimize 
+;minzq	Minimizing 
+;mjr	Major 
+;mkt	Market 
+;mkt'	Market's 
+;mktq	Marketing 
+;mkts	Markets 
+;mkts'	Markets' 
+;mnr	Minor 
+;mond	Monday 
+;mond'	Monday's 
+;monds	Mondays 
+;monds'	Mondays' 
+;mtg	Meeting 
+;mtg'	Meeting's 
+;mtgs	Meetings 
+;mtgs'	Meetings' 
+;must'	Mustn't 
+;mv	Move 
+;mv'	Move's 
+;mvq	Moving 
+;mvs	Moves 
+;mvs'	Moves' 
+;n	No 
+;n0	Zero 
+;n1	One 
+;n10	Ten 
+;n11	Eleven 
+;n12	Twelve 
+;n13	Thirteen 
+;n14	Fourteen 
+;n15	Fifteen 
+;n16	Sixteen 
+;n17	Seventeen 
+;n18	Eighteen 
+;n19	Nineteen 
+;n2	Two 
+;n20	Twenty 
+;n3	Three 
+;n4	Four 
+;n5	Five 
+;n6	Six 
+;n7	Seven 
+;n8	Eight 
+;n9	Nine 
+;nd	Need 
+;nd'	Needn't 
+;nov	November 
+;nov'	November's 
+;novs	Novembers 
+;novs'	Novembers' 
+;nv	Never 
+;o	Of 
+;o0	Zeroth 
+;o1	First 
+;o10	Tenth 
+;o11	Eleventh 
+;o12	Twelfth 
+;o13	Thirteenth 
+;o14	Fourteenth 
+;o15	Fifteenth 
+;o16	Sixteenth 
+;o17	Seventeenth 
+;o18	Eighteenth 
+;o19	Nineteenth 
+;o2	Second 
+;o20	Twentieth 
+;o3	Third 
+;o4	Fourth 
+;o5	Fifth 
+;o6	Sixth 
+;o7	Seventh 
+;o8	Eighth 
+;o9	Ninth 
+;oct	October 
+;oct'	October's 
+;octs	Octobers 
+;octs'	Octobers' 
+;org	Organization 
+;org'	Organization's 
+;orgs	Organizations 
+;orgs'	Organizations' 
+;oth	Other 
+;oth'	Other's 
+;othq	Othering 
+;oths	Others 
+;oths'	Others' 
+;othw	Otherwise 
+;ought'	Oughtn't 
+;ov	Over 
+;oy	Only 
+;pls	Please 
+;ppl	People 
+;ppl'	People's 
+;pres	President 
+;pres'	President's 
+;press'	Presidents' 
+;q	Question 
+;q'	Question's 
+;qq	Questioning 
+;qs	Questions 
+;qs'	Questions' 
+;r	Are 
+;r'	Aren't 
+;reqm	Requirement 
+;reqm'	Requirement's 
+;reqms	Requirements 
+;reqms'	Requirements' 
+;rly	Really 
+;rqst	Request 
+;rqst'	Request's 
+;rqsts	Requests 
+;rqsts'	Requests' 
+;rt	Right 
+;rt'	Right's 
+;rtq	Righting 
+;rts	Rights 
+;rts'	Rights' 
+;s	Is 
+;s'	Isn't 
+;satd	Saturday 
+;satd'	Saturday's 
+;satds	Saturdays 
+;satds'	Saturdays' 
+;sd	Should 
+;sd'	Shouldn't 
+;sep	September 
+;sep'	September's 
+;seps	Septembers 
+;seps'	Septembers' 
+;sev	Several 
+;smth	Something 
+;smth'	Something's 
+;smths	Somethings 
+;smths'	Somethings' 
+;sund	Sunday 
+;sund'	Sunday's 
+;sunds	Sundays 
+;sunds'	Sundays' 
+;svc	Service 
+;svc'	Service's 
+;svcs	Services 
+;svcs'	Services' 
+;t	To 
+;tg	Thing 
+;tg'	Thing's 
+;tgs	Things 
+;tgs'	Things' 
+;tho	Though 
+;thou	Thousand 
+;thous	Thousands 
+;thous'	Thousands's 
+;thouss'	Thousandss' 
+;thro	Through 
+;thur	Thursday 
+;thur'	Thursday's 
+;thurs	Thursdays 
+;thurs'	Thursdays' 
+;tks	Thanks 
+;tmrw	Tomorrow 
+;tn	Tonight 
+;tn'	Tonight's 
+;tog	Together 
+;tril	Trillion 
+;tril'	Trillion's 
+;trils	Trillions 
+;trils'	Trillions' 
+;tt	That 
+;tues	Tuesday 
+;tues'	Tuesday's 
+;tuess	Tuesdays 
+;tuess'	Tuesdays' 
+;u	You 
+;u'	You're 
+;ur	Your 
+;v	Very 
+;w	Was 
+;w'	Wasn't 
+;wd	Would 
+;wd'	Wouldn't 
+;weds	Wednesday 
+;weds'	Wednesday's 
+;wedss	Wednesdays 
+;wedss'	Wednesdays' 
+;wo	Without 
+;wo'	Won't 
+;x	Not 
+;y	Yes 
+;yh	Yeah 
+abt	about 
+acty	actually 
+addr	address 
+af	after 
+ai'	ain't 
+al	also 
+appt	appointment 
+appt'	appointment's 
+appts	appointments 
+appts'	appointments' 
+apr	April 
+apr'	April's 
+aprs	Aprils 
+aprs'	Aprils' 
+aptm	apartment 
+aptm'	apartment's 
+aptms	apartments 
+aptms'	apartments' 
+ard	around 
+aug	August 
+aug'	August's 
+augs	Augusts 
+augs'	Augusts' 
+b	be 
+b,atl	Atlanta Hawks 
+b,bkn	Brooklyn Nets 
+b,bos	Boston Celtics 
+b,cha	Charlotte Hornets 
+b,chi	Chicago Bulls 
+b,cle	Cleveland Cavaliers 
+b,dal	Dallas Mavericks 
+b,den	Denver Nuggets 
+b,det	Detroit Pistons 
+b,gsw	Golden State Warriors 
+b,hou	Houston Rockets 
+b,ind	Indiana Pacers 
+b,lac	Los Angeles Clippers 
+b,lal	Los Angeles Lakers 
+b,mem	Memphis Grizzlies 
+b,mia	Miami Heat 
+b,mil	Milwaukee Bucks 
+b,min	Minnesota Timberwolves 
+b,nba	National Basketball Association 
+b,nop	New Orleans Pelicans 
+b,nyk	New York Knicks 
+b,okc	Oklahoma City Thunder 
+b,orl	Orlando Magic 
+b,phx	Phoenix Suns 
+b,por	Portland Trail Blazers 
+b,sac	Sacramento Kings 
+b,sas	San Antonio Spurs 
+b,tor	Toronto Raptors 
+b,uta	Utah Jazz 
+b,was	Washington Wizards 
+bb	baby 
+bb'	baby's 
+bbs	babies 
+bbs'	babies' 
+bc	because 
+bf	before 
+bil	billion 
+bil'	billion's 
+bils	billions 
+bils'	billions' 
+bn	been 
+bt	but 
+bw	between 
+c	can 
+c'	can't 
+c,ad	Andorra 
+c,ae	United Arab Emirates 
+c,af	Afghanistan 
+c,ag	Antigua and Barbuda 
+c,ai	Anguilla 
+c,al	Albania 
+c,am	Armenia 
+c,an	Netherlands Antilles 
+c,ao	Angola 
+c,aq	Antarctica 
+c,ar	Argentina 
+c,as	American Samoa 
+c,at	Austria 
+c,au	Australia 
+c,aw	Aruba 
+c,az	Azerbaijan 
+c,ba	Bosnia and Herzegovina 
+c,bb	Barbados 
+c,bd	Bangladesh 
+c,be	Belgium 
+c,bf	Burkina Faso 
+c,bg	Bulgaria 
+c,bh	Bahrain 
+c,bi	Burundi 
+c,bj	Benin 
+c,bm	Bermuda 
+c,bn	Brunei 
+c,bo	Bolivia 
+c,br	Brazil 
+c,bs	Bahamas 
+c,bt	Bhutan 
+c,bv	Bouvet Island 
+c,bw	Botswana 
+c,by	Belarus 
+c,bz	Belize 
+c,ca	Canada 
+c,cc	Coc 
+c,cd	Democratic Republic of the Congo 
+c,cf	Central African Republic 
+c,cg	Congo 
+c,ch	Switzerland 
+c,ci	Ivory Coast 
+c,ck	Cook Islands 
+c,cl	Chile 
+c,cm	Cameroon 
+c,cn	China 
+c,co	Colombia 
+c,cr	Costa Rica 
+c,cu	Cuba 
+c,cv	Cape Verde 
+c,cx	Christmas Island 
+c,cy	Cyprus 
+c,cz	Czech Republic 
+c,de	Germany 
+c,dj	Djibouti 
+c,dk	Denmark 
+c,dm	Dominica 
+c,do	Dominican Republic 
+c,dz	Algeria 
+c,ec	Ecuador 
+c,ee	Estonia 
+c,eg	Egypt 
+c,eh	Western Sahara 
+c,er	Eritrea 
+c,es	Spain 
+c,et	Ethiopia 
+c,fi	Finland 
+c,fj	Fiji 
+c,fk	Falkland Islands 
+c,fm	Micronesia 
+c,fo	Faroe Islands 
+c,fr	France 
+c,ga	Gabon 
+c,gb	United Kingdom 
+c,gd	Grenada 
+c,gf	French Guiana 
+c,gg	Guernsey 
+c,gh	Ghana 
+c,gi	Gibraltar 
+c,gl	Greenland 
+c,gm	Gambia 
+c,gn	Guinea 
+c,gp	Guadeloupe 
+c,gq	Equatorial Guinea 
+c,gr	Greece 
+c,gs	South Georgia and the South Sandwich Islands 
+c,gt	Guatemala 
+c,gu	Guam 
+c,gy	Guyana 
+c,hk	Hong Kong 
+c,hm	Heard Island and McDonald Islands 
+c,hn	Honduras 
+c,hr	Croatia 
+c,ht	Haiti 
+c,hu	Hungary 
+c,id	Indonesia 
+c,ie	Ireland 
+c,il	Israel 
+c,im	Isle of Man 
+c,in	India 
+c,io	British Indian Ocean Territory 
+c,iq	Iraq 
+c,ir	Iran 
+c,is	Iceland 
+c,it	Italy 
+c,je	Jersey 
+c,jm	Jamaica 
+c,jo	Jordan 
+c,jp	Japan 
+c,ke	Kenya 
+c,kg	Kyrgyzstan 
+c,kh	Cambodia 
+c,ki	Kiribati 
+c,km	Comoros 
+c,kn	Saint Kitts and Nevis 
+c,kp	Democratic People's Republic of Korea 
+c,kr	South Korea 
+c,kw	Kuwait 
+c,ky	Cayman Islands 
+c,kz	Kazakhstan 
+c,la	Laos 
+c,lb	Lebanon 
+c,lc	Saint Lucia 
+c,li	Liechtenstein 
+c,lk	Sri Lanka 
+c,lr	Liberia 
+c,ls	Lesotho 
+c,lt	Lithuania 
+c,lu	Luxembourg 
+c,lv	Latvia 
+c,ly	Libya 
+c,ma	Morocco 
+c,mc	Monaco 
+c,md	Moldova 
+c,me	Montenegro 
+c,mg	Madagascar 
+c,mh	Marshall Islands 
+c,mk	Macedonia 
+c,ml	Mali 
+c,mm	Myanmar 
+c,mn	Mongolia 
+c,mo	Macao 
+c,mp	Northern Mariana Islands 
+c,mq	Martinique 
+c,mr	Mauritania 
+c,ms	Montserrat 
+c,mt	Malta 
+c,mu	Mauritius 
+c,mv	Maldives 
+c,mw	Malawi 
+c,mx	Mexico 
+c,my	Malaysia 
+c,mz	Mozambique 
+c,na	Namibia 
+c,nc	New Caledonia 
+c,ne	Niger 
+c,nf	Norfolk Island 
+c,ng	Nigeria 
+c,ni	Nicaragua 
+c,nl	Netherlands 
+c,no	Norway 
+c,np	Nepal 
+c,nr	Nauru 
+c,nu	Niue 
+c,nz	New Zealand 
+c,om	Oman 
+c,pa	Panama 
+c,pe	Peru 
+c,pf	French Polynesia 
+c,pg	Papua New Guinea 
+c,ph	Philippines 
+c,pk	Pakistan 
+c,pl	Poland 
+c,pm	Saint Pierre and Miquelon 
+c,pn	Pitcairn 
+c,pr	Puerto Rico 
+c,ps	Palestinian Territory 
+c,pt	Portugal 
+c,pw	Palau 
+c,py	Paraguay 
+c,qa	Qatar 
+c,ro	Romania 
+c,rs	Serbia 
+c,ru	Russia 
+c,rw	Rwanda 
+c,sa	Saudi Arabia 
+c,sb	Solomon Islands 
+c,sc	Seychelles 
+c,sd	Sudan 
+c,se	Sweden 
+c,sg	Singapore 
+c,si	Slovenia 
+c,sj	Svalbard and Jan Mayen 
+c,sk	Slovakia 
+c,sl	Sierra Leone 
+c,sm	San Marino 
+c,sn	Senegal 
+c,so	Somalia 
+c,sr	Suriname 
+c,ss	South Sudan 
+c,st	Sao Tome and Principe 
+c,sv	El Salvador 
+c,sy	Syrian Arab Republic 
+c,sz	Swaziland 
+c,tc	Turks and Caicos Islands 
+c,td	Chad 
+c,tf	French Southern Territories 
+c,tg	Togo 
+c,th	Thailand 
+c,tj	Tajikistan 
+c,tk	Tokelau 
+c,tm	Turkmenistan 
+c,tn	Tunisia 
+c,to	Tonga 
+c,tr	Turkey 
+c,tt	Trinidad and Tobago 
+c,tv	Tuvalu 
+c,tw	Taiwan 
+c,tz	Tanzania 
+c,ua	Ukraine 
+c,ug	Uganda 
+c,um	United States Minor Outlying Islands 
+c,us	United States 
+c,uy	Uruguay 
+c,uz	Uzbekistan 
+c,va	Vatican City 
+c,vc	St Vincent and the Grenadines 
+c,ve	Venezuela 
+c,vg	British Virgin Islands 
+c,vi	US Virgin Islands 
+c,vn	Vietnam 
+c,vu	Vanuatu 
+c,wf	Wallis and Futuna 
+c,ws	Samoa 
+c,ye	Yemen 
+c,yt	Mayotte 
+c,za	South Africa 
+c,zm	Zambia 
+c,zw	Zimbabwe 
+cd	could 
+cd'	couldn't 
+ctx	context 
+ctx'	context's 
+ctxs'	contexts' 
+cx	complex 
+d	and 
+dec	December 
+dec'	December's 
+decs	Decembers 
+decs'	Decembers' 
+dept	department 
+dept'	department's 
+depts	departments 
+depts'	departments' 
+di'	didn't 
+dn	down 
+do'	don't 
+doz	dozen 
+doz'	dozen's 
+dozs	dozens 
+dozs'	dozens' 
+e	they 
+e,ac	actinium 
+e,ag	silver 
+e,al	aluminum 
+e,am	americium 
+e,ar	argon 
+e,as	arsenic 
+e,at	astatine 
+e,au	gold 
+e,b	boron 
+e,ba	barium 
+e,be	beryllium 
+e,bh	bohrium 
+e,bi	bismuth 
+e,bk	berkelium 
+e,br	bromine 
+e,c	carbon 
+e,ca	calcium 
+e,cd	cadmium 
+e,ce	cerium 
+e,cf	californium 
+e,cl	chlorine 
+e,cm	curium 
+e,cn	copernicium 
+e,co	cobalt 
+e,cr	chromium 
+e,cs	cesium 
+e,cu	copper 
+e,db	dubnium 
+e,ds	darmstadtium 
+e,dy	dysprosium 
+e,er	erbium 
+e,es	einsteinium 
+e,eu	europium 
+e,f	fluorine 
+e,fe	iron 
+e,fl	flerovium 
+e,fm	fermium 
+e,fr	francium 
+e,ga	gallium 
+e,gd	gadolinium 
+e,ge	germanium 
+e,h	hydrogen 
+e,he	helium 
+e,hf	hafnium 
+e,hg	mercury 
+e,ho	holmium 
+e,hs	hassium 
+e,i	iodine 
+e,in	indium 
+e,ir	iridium 
+e,k	potassium 
+e,kr	krypton 
+e,la	lanthanum 
+e,li	lithium 
+e,lr	lawrencium 
+e,lu	lutetium 
+e,lv	livermorium 
+e,mc	moscovium 
+e,md	mendelevium 
+e,mg	magnesium 
+e,mn	manganese 
+e,mo	molybdenum 
+e,mt	meitnerium 
+e,n	nitrogen 
+e,na	sodium 
+e,nb	niobium 
+e,nd	neodymium 
+e,ne	neon 
+e,nh	nihonium 
+e,ni	nickel 
+e,no	nobelium 
+e,np	neptunium 
+e,o	oxygen 
+e,og	oganesson 
+e,os	osmium 
+e,p	phosphorus 
+e,pa	protactinium 
+e,pb	lead 
+e,pd	palladium 
+e,pm	promethium 
+e,po	polonium 
+e,pr	praseodymium 
+e,pt	platinum 
+e,pu	plutonium 
+e,ra	radium 
+e,rb	rubidium 
+e,re	rhenium 
+e,rf	rutherfordium 
+e,rg	roentgenium 
+e,rh	rhodium 
+e,rn	radon 
+e,ru	ruthenium 
+e,s	sulfur 
+e,sb	antimony 
+e,sc	scandium 
+e,se	selenium 
+e,sg	seaborgium 
+e,si	silicon 
+e,sm	samarium 
+e,sn	tin 
+e,sr	strontium 
+e,ta	tantalum 
+e,tb	terbium 
+e,tc	technetium 
+e,te	tellurium 
+e,th	thorium 
+e,ti	titanium 
+e,tl	thallium 
+e,tm	thulium 
+e,ts	tennessine 
+e,u	uranium 
+e,v	vanadium 
+e,w	wolfram 
+e,xe	xenon 
+e,y	yttrium 
+e,yb	ytterbium 
+e,zn	zinc 
+e,zr	zirconium 
+ee	were 
+ee'	weren't 
+eml	email 
+eml'	email's 
+emls	emails 
+emls'	emails' 
+esp	especially 
+evthg	everything 
+evthg'	everything's 
+evy	every 
+f	for 
+feb	February 
+feb'	February's 
+febs	Februarys 
+febs'	Februarys' 
+frid	Friday 
+frid'	Friday's 
+frids	Fridays 
+frids'	Fridays' 
+furth	further 
+fwd	forward 
+gd	good 
+govt	government 
+govt'	government's 
+govts	governments 
+govts'	governments' 
+h	this 
+had'	hadn't 
+has'	hasn't 
+hr	her 
+hs	his 
+hun	hundred 
+hun'	hundred's 
+huns	hundreds 
+huns'	hundreds' 
+hv	have 
+hvq	having 
+hw	how 
+hwv	however 
+i	I 
+id	I'd 
+il	I'll 
+im	I'm 
+info	information 
+intl	international 
+intlly	internationally 
+io	into 
+ist	interest 
+ist'	interest's 
+istq	interesting 
+ists	interests 
+ists'	interests' 
+iv	I've 
+j	just 
+jan	January 
+jan'	January's 
+jans	Januarys 
+jans'	Januarys' 
+jul	July 
+jul'	July's 
+juls	Julys 
+juls'	Julys' 
+jun	June 
+jun'	June's 
+juns	Junes 
+juns'	Junes' 
+k	okay 
+kp	keep 
+kpq	keeping 
+kw	know 
+kwq	knowing 
+kwqly	knowingly 
+l	the 
+lil	little 
+lilst	littlest 
+ll	will 
+ll'	willn't 
+m	from 
+mar	March 
+mar'	March's 
+mars	Marchs 
+mars'	Marchs' 
+maxm	maximum 
+maxm'	maximum's 
+maxz	maximize 
+maxzq	maximizing 
+mgmt	management 
+mgmt'	management's 
+mh	much 
+mil	million 
+mil'	million's 
+mils	millions 
+mils'	millions' 
+minm	minimum 
+minm'	minimum's 
+minz	minimize 
+minzq	minimizing 
+mjr	major 
+mkt	market 
+mkt'	market's 
+mktq	marketing 
+mkts	markets 
+mkts'	markets' 
+mnr	minor 
+mond	Monday 
+mond'	Monday's 
+monds	Mondays 
+monds'	Mondays' 
+mtg	meeting 
+mtg'	meeting's 
+mtgs	meetings 
+mtgs'	meetings' 
+must'	mustn't 
+mv	move 
+mv'	move's 
+mvq	moving 
+mvs	moves 
+mvs'	moves' 
+n	no 
+n0	zero 
+n1	one 
+n10	ten 
+n11	eleven 
+n12	twelve 
+n13	thirteen 
+n14	fourteen 
+n15	fifteen 
+n16	sixteen 
+n17	seventeen 
+n18	eighteen 
+n19	nineteen 
+n2	two 
+n20	twenty 
+n3	three 
+n4	four 
+n5	five 
+n6	six 
+n7	seven 
+n8	eight 
+n9	nine 
+nd	need 
+nd'	needn't 
+nov	November 
+nov'	November's 
+novs	Novembers 
+novs'	Novembers' 
+nv	never 
+o	of 
+o0	zeroth 
+o1	first 
+o10	tenth 
+o11	eleventh 
+o12	twelfth 
+o13	thirteenth 
+o14	fourteenth 
+o15	fifteenth 
+o16	sixteenth 
+o17	seventeenth 
+o18	eighteenth 
+o19	nineteenth 
+o2	second 
+o20	twentieth 
+o3	third 
+o4	fourth 
+o5	fifth 
+o6	sixth 
+o7	seventh 
+o8	eighth 
+o9	ninth 
+oct	October 
+oct'	October's 
+octs	Octobers 
+octs'	Octobers' 
+org	organization 
+org'	organization's 
+orgs	organizations 
+orgs'	organizations' 
+oth	other 
+oth'	other's 
+othq	othering 
+oths	others 
+oths'	others' 
+othw	otherwise 
+ought'	oughtn't 
+ov	over 
+oy	only 
+pls	please 
+ppl	people 
+ppl'	people's 
+pres	president 
+pres'	president's 
+press'	presidents' 
+q	question 
+q'	question's 
+qq	questioning 
+qs	questions 
+qs'	questions' 
+r	are 
+r'	aren't 
+reqm	requirement 
+reqm'	requirement's 
+reqms	requirements 
+reqms'	requirements' 
+rly	really 
+rqst	request 
+rqst'	request's 
+rqsts	requests 
+rqsts'	requests' 
+rt	right 
+rt'	right's 
+rtq	righting 
+rts	rights 
+rts'	rights' 
+s	is 
+s'	isn't 
+satd	Saturday 
+satd'	Saturday's 
+satds	Saturdays 
+satds'	Saturdays' 
+sd	should 
+sd'	shouldn't 
+sep	September 
+sep'	September's 
+seps	Septembers 
+seps'	Septembers' 
+sev	several 
+smth	something 
+smth'	something's 
+smths	somethings 
+smths'	somethings' 
+sund	Sunday 
+sund'	Sunday's 
+sunds	Sundays 
+sunds'	Sundays' 
+svc	service 
+svc'	service's 
+svcs	services 
+svcs'	services' 
+t	to 
+tg	thing 
+tg'	thing's 
+tgs	things 
+tgs'	things' 
+tho	though 
+thou	thousand 
+thous	thousands 
+thous'	thousands's 
+thouss'	thousandss' 
+thro	through 
+thur	Thursday 
+thur'	Thursday's 
+thurs	Thursdays 
+thurs'	Thursdays' 
+tks	thanks 
+tmrw	tomorrow 
+tn	tonight 
+tn'	tonight's 
+tog	together 
+tril	trillion 
+tril'	trillion's 
+trils	trillions 
+trils'	trillions' 
+tt	that 
+tues	Tuesday 
+tues'	Tuesday's 
+tuess	Tuesdays 
+tuess'	Tuesdays' 
+u	you 
+u'	you're 
+ur	your 
+v	very 
+w	was 
+w'	wasn't 
+wd	would 
+wd'	wouldn't 
+weds	Wednesday 
+weds'	Wednesday's 
+wedss	Wednesdays 
+wedss'	Wednesdays' 
+wo	without 
+wo'	won't 
+x	not 
 x,"a	ä
 x,"o	ö
 x,"u	ü
@@ -2065,6 +2065,6 @@ x,|||-	⊪
 x,~	∼
 x,~=	≅`≃
 x,~~	≈
-y	yes
-yh	yeah
+y	yes 
+yh	yeah 
 ENDCHARACTER
