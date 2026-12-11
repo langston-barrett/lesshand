@@ -42,16 +42,18 @@ Install only one of them.
 
 ## Turning it on and off
 
-Espanso can be turned on and off by double-tapping a key, such as the right
-Ctrl key. To set this up, add the following to `config/default.yml`:
+Espanso can be turned on and off by double-tapping a key, such as the right Alt
+key (Option on a Mac). To set this up, add the following to
+`config/default.yml`:
 
 ```yaml
-toggle_key: RIGHT_CTRL
+toggle_key: RIGHT_ALT
 ```
 
-Other options include `ALT`, `RIGHT_ALT`, `SHIFT`, and `META`. Alternatively,
-bind `espanso cmd toggle` to a keyboard shortcut in your desktop environment.
-Either way, this turns off all of Espanso, not just Lesshand.
+Other options include `ALT`, `CTRL`, `SHIFT`, and `META` (Command on a Mac),
+each with `LEFT_` and `RIGHT_` variants. Alternatively, bind
+`espanso cmd toggle` to a keyboard shortcut in your desktop environment. Either
+way, this turns off all of Espanso, not just Lesshand.
 
 ## Limitations
 
