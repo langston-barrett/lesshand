@@ -21,7 +21,7 @@ jobs:
     - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a # v6.0.1
       with:
         persist-credentials: false
-    - uses: langston-barrett/gha/.github/actions/install-linters@b44a985fce946d41805fe58f746e46d04c612b43
+    - uses: langston-barrett/gha/.github/actions/install-linters@f269bf530fe74793504ddc12ab30aad4064ffc3b
     - uses: langston-barrett/lun/.github/actions/lun@08874e1dcae5547ce14fd40c6b8f733e3454619f
       with:
         version: "0.13.0"
